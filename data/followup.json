@@ -1,6 +1,1410 @@
 {
-  "generated_at": "2026-12-03T04:34:44.348Z",
+  "generated_at": "2026-12-04T05:42:45.080Z",
   "ads": [
+    {
+      "id": "31135421",
+      "headline": "Familjehemskonsulent till Nytida familjehem",
+      "employer": "Nytida AB",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-06-03T14:37:02",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31135421",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-09-02T11:41:08.902Z",
+      "last_seen": "2026-10-11T11:11:20.103Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31274309",
+      "headline": "Socialsekreterare | Lernia | Trollhättan",
+      "employer": "Lernia Bemanning AB",
+      "municipality": "Trollhättan",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-07-15T10:10:47",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31274309",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-09-02T11:41:08.902Z",
+      "last_seen": "2026-09-07T09:56:24.724Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31337308",
+      "headline": "Socialsekreterare till Ekonomiskt bistånd",
+      "employer": "Västerås kommun",
+      "municipality": "Västerås",
+      "region": "Västmanlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-08-11T01:35:07",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31337308",
+      "manager_name": "Jasmina   Andersson",
+      "manager_role": "Rekryterande chef ",
+      "manager_phone": "021-39 39 58",
+      "manager_email": "jasmina.andersson@vasteras.se",
+      "first_seen": "2026-09-02T11:41:08.902Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31373460",
+      "headline": "Hälso- och sjukvårdskurator psykiatriska mottagningen, Strängnäs",
+      "employer": "REGION SÖRMLAND",
+      "municipality": "Strängnäs",
+      "region": "Södermanlands län",
+      "category": "Kurator",
+      "publication_date": "2026-08-19T16:18:10",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31373460",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-09-02T11:41:08.902Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31379406",
+      "headline": "Familjehemskonsulent till Prosperum AB",
+      "employer": "Prosperum HVB AB",
+      "municipality": "Falun",
+      "region": "Dalarnas län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-08-20T23:12:35",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31379406",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-09-02T11:41:08.902Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31393501",
+      "headline": "Kära Socionom, är det oss du söker?",
+      "employer": "Vårdbemanning Sverige AB",
+      "municipality": "Skellefteå",
+      "region": "Västerbottens län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-08-25T11:26:45",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31393501",
+      "manager_name": "Socionombemanning Sverige",
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": "socionom@vbsverige.se",
+      "first_seen": "2026-09-02T11:41:08.902Z",
+      "last_seen": "2026-10-08T11:45:51.312Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31449026",
+      "headline": "Socialsekreterare| Lernia | Trollhättan",
+      "employer": "Lernia Bemanning AB",
+      "municipality": "Trollhättan",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-09-08T08:51:00",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31449026",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-09-08T09:20:43.677Z",
+      "last_seen": "2026-09-30T10:53:16.262Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31521075",
+      "headline": "Dedicare söker socionomkonsult inom vuxen/missbruk",
+      "employer": "Dedicare AB (publ)",
+      "municipality": "Stockholm",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-09-25T13:23:19",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31521075",
+      "manager_name": "Hila Hezaveh",
+      "manager_role": "Operativ Chef",
+      "manager_phone": "+46761286594",
+      "manager_email": "hila.hezaveh@dedicare.se",
+      "first_seen": "2026-09-26T09:41:27.396Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31524545",
+      "headline": "Kurator/rehabkordinator",
+      "employer": "REGION ÖSTERGÖTLAND",
+      "municipality": "Motala",
+      "region": "Östergötlands län",
+      "category": "Kurator",
+      "publication_date": "2026-09-28T00:00:36",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31524545",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-09-28T11:25:42.157Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31572944",
+      "headline": "Samordnare med behandlingskompetens till Lynx Omsorg/LynxBo i Örebro",
+      "employer": "Lynx Omsorg AB",
+      "municipality": "Örebro",
+      "region": "Örebro län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-08T16:21:05",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31572944",
+      "manager_name": "Morgan Pätsi",
+      "manager_role": "Koordinator, operativt ansvarig",
+      "manager_phone": "0702524501",
+      "manager_email": "morgan.patsi@brinkenbehandling.se",
+      "first_seen": "2026-10-09T11:38:31.349Z",
+      "last_seen": "2026-11-12T13:31:10.653Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31592645",
+      "headline": "FemCenter kvinnojour söker barnsamordnare ",
+      "employer": "Femcenter",
+      "municipality": "Malmö",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-15T23:03:50",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31592645",
+      "manager_name": "Barshank  Kheder",
+      "manager_role": "Tillförordnad föreståndare",
+      "manager_phone": "040238700",
+      "manager_email": "barshank.kheder@femcenter.se",
+      "first_seen": "2026-10-16T09:28:48.763Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31601954",
+      "headline": "Skolkurator till gymnasieskola i Malmö",
+      "employer": "Allbry AB",
+      "municipality": "Malmö",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-15T14:45:10",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31601954",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-10-16T09:28:48.763Z",
+      "last_seen": "2026-10-28T10:57:21.033Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31606062",
+      "headline": "Skolkurator- Engelska Skolan Sundsvall",
+      "employer": "Internationella Engelska Skolan i Sverige AB",
+      "municipality": "Sundsvall",
+      "region": "Västernorrlands län",
+      "category": "Kurator",
+      "publication_date": "2026-10-16T11:44:55",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31606062",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-10-17T08:59:45.691Z",
+      "last_seen": "2026-10-18T09:19:14.510Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31615254",
+      "headline": "Kundansvarig inom personlig assistans i Örebro",
+      "employer": "AB Omsorgscompagniet i Norden",
+      "municipality": "Örebro",
+      "region": "Örebro län",
+      "category": "Övrigt socialt arbete",
+      "publication_date": "2026-10-19T15:28:39",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31615254",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-10-20T09:47:42.656Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31619154",
+      "headline": "Vi på Attendo söker nu en Gruppchef till Ädelstenens äldreboende",
+      "employer": "Attendo Sverige AB",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-20T12:46:46",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31619154",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-10-21T09:48:44.182Z",
+      "last_seen": "2026-11-29T13:56:46.346Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31619171",
+      "headline": "Socionom - sjukvårdskurator - KBT-terapeut till  Kalix hälsocentral",
+      "employer": "REGION NORRBOTTEN",
+      "municipality": "Kalix",
+      "region": "Norrbottens län",
+      "category": "Kurator",
+      "publication_date": "2026-10-20T12:45:28",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31619171",
+      "manager_name": "Jenny Arvidsson",
+      "manager_role": "Enhetschef",
+      "manager_phone": "0920-284000",
+      "manager_email": "jenny.arvidsson@norrbotten.se",
+      "first_seen": "2026-10-21T09:48:44.182Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31623699",
+      "headline": "Skolkurator till Drottningdals och Vätö skolor ",
+      "employer": "Norrtälje kommun",
+      "municipality": "Norrtälje",
+      "region": "Stockholms län",
+      "category": "Kurator",
+      "publication_date": "2026-10-21T07:55:05",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31623699",
+      "manager_name": "Laura   Balan",
+      "manager_role": "Rektor",
+      "manager_phone": null,
+      "manager_email": "laura.balan@norrtalje.se",
+      "first_seen": "2026-10-21T09:48:44.182Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31624029",
+      "headline": "Familjepedagog - Familjestödsgruppen",
+      "employer": "Uppsala kommun",
+      "municipality": "Uppsala",
+      "region": "Uppsala län",
+      "category": "Biståndsbedömare",
+      "publication_date": "2026-10-21T08:50:15",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31624029",
+      "manager_name": "Sofia   Bucht",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+46187275504",
+      "manager_email": null,
+      "first_seen": "2026-10-21T09:48:44.182Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31632129",
+      "headline": "Socionom",
+      "employer": "Vilhelmina kommun",
+      "municipality": "Vilhelmina",
+      "region": "Västerbottens län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-22T13:30:41",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31632129",
+      "manager_name": "Marie Johansson",
+      "manager_role": "Tf. IFO-chef",
+      "manager_phone": "0940-14646",
+      "manager_email": "marie.johansson@vilhelmina.se",
+      "first_seen": "2026-10-23T09:43:59.860Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31643400",
+      "headline": "Socialsekreterare till enheten Barn och Unga Myndighet",
+      "employer": "Nynäshamns kommun",
+      "municipality": "Nynäshamn",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-26T10:29:42",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31643400",
+      "manager_name": "Alejandra Asenjo Padilla",
+      "manager_role": "Gruppchef",
+      "manager_phone": "+46852068842",
+      "manager_email": "alejandra.asenjopadilla@nynashamn.se",
+      "first_seen": "2026-10-26T10:44:45.673Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31648774",
+      "headline": "Finspångs kommun söker arbetsmarknadskoordinator till Återbruket",
+      "employer": "Finspångs kommun",
+      "municipality": "Finspång",
+      "region": "Östergötlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-27T10:18:41",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31648774",
+      "manager_name": "Ewa Sicko Andersson",
+      "manager_role": null,
+      "manager_phone": "0122-85503",
+      "manager_email": "ewa.sicko-andersson@finspang.se",
+      "first_seen": "2026-10-27T10:11:32.675Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31667607",
+      "headline": "Vi söker ytterligare en Kurator till Drottning Blankas Gymnasieskola i Malm",
+      "employer": "AcadeMedia Support AB",
+      "municipality": "Malmö",
+      "region": "Skåne län",
+      "category": "Kurator",
+      "publication_date": "2026-10-30T15:30:36",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31667607",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-10-31T10:43:04.645Z",
+      "last_seen": "2026-11-16T13:20:35.390Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31667786",
+      "headline": "Socialsekreterare Barn och Familj - Individ- och familjeomsorgen",
+      "employer": "Ånge kommun",
+      "municipality": "Ånge",
+      "region": "Västernorrlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-10-30T16:06:40",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31667786",
+      "manager_name": "Evelina Hägg",
+      "manager_role": "Rekryterande chef",
+      "manager_phone": "0690250247",
+      "manager_email": "evelina.hagg@ange.se",
+      "first_seen": "2026-10-31T10:43:04.645Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31674832",
+      "headline": "Föreståndare till Kristianstad Kvinnojours skyddade boende",
+      "employer": "Kristianstad Kvinnojour",
+      "municipality": "Kristianstad",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-02T15:44:20",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31674832",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-03T12:36:07.428Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31682169",
+      "headline": "Familjerätten söker en ny driven familjerättssekreterare",
+      "employer": "Nynäshamns kommun",
+      "municipality": "Nynäshamn",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-04T08:18:58",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31682169",
+      "manager_name": "van Farid Matti",
+      "manager_role": "Enhetschef Mottagning",
+      "manager_phone": "+46852068088",
+      "manager_email": "van.faridmatti@nynashamn.se",
+      "first_seen": "2026-11-04T12:46:10.193Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31688543",
+      "headline": "Socialsekreterare inom området barn och unga",
+      "employer": "Lessebo kommun",
+      "municipality": "Lessebo",
+      "region": "Kronobergs län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-05T10:15:09",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31688543",
+      "manager_name": "Malin   Magnusson",
+      "manager_role": "Enhetschef Barn och familj",
+      "manager_phone": "+4647812609",
+      "manager_email": "malin.magnusson@lessebo.se",
+      "first_seen": "2026-11-05T12:55:03.031Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31689218",
+      "headline": "Biståndshandläggare – funktionsstödsomsorg vuxen LSS och SoL",
+      "employer": "Nyköpings kommun",
+      "municipality": "Nyköping",
+      "region": "Södermanlands län",
+      "category": "Biståndsbedömare",
+      "publication_date": "2026-11-05T11:30:14",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31689218",
+      "manager_name": "Baktash   Nayosh",
+      "manager_role": "Myndighetschef",
+      "manager_phone": null,
+      "manager_email": "baktash.naysoh@nykoping.se",
+      "first_seen": "2026-11-05T12:55:03.031Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31695144",
+      "headline": "Socialsekreterare till familjehemsvården",
+      "employer": "Nynäshamns kommun",
+      "municipality": "Nynäshamn",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-06T10:25:42",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31695144",
+      "manager_name": "Anna Larsson",
+      "manager_role": "gruppchef",
+      "manager_phone": "+46852068147",
+      "manager_email": "anna.larsson@nynashamn.se",
+      "first_seen": "2026-11-06T12:42:45.733Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31695461",
+      "headline": "Led med mod och omtanke - Gruppchef till BoU mottagning och familjerätt",
+      "employer": "Nynäshamns kommun",
+      "municipality": "Nynäshamn",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-06T10:57:58",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31695461",
+      "manager_name": "van Farid Matti",
+      "manager_role": "Enhetschef Mottagning",
+      "manager_phone": "+46852068088",
+      "manager_email": "van.faridmatti@nynashamn.se",
+      "first_seen": "2026-11-06T12:42:45.733Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31698007",
+      "headline": "Socialsekreterare, utredning och uppföljning på enheten för barn och unga",
+      "employer": "Bjuvs kommun",
+      "municipality": "Bjuv",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-06T15:00:08",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31698007",
+      "manager_name": "Caroline   Bossner",
+      "manager_role": "Enhetschef barn och unga",
+      "manager_phone": "+46424585053",
+      "manager_email": null,
+      "first_seen": "2026-11-07T11:29:53.729Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31701582",
+      "headline": "Talenti söker kurator på deltid",
+      "employer": "Talenti Sverige AB",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Kurator",
+      "publication_date": "2026-11-09T06:52:59",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31701582",
+      "manager_name": "Emma Rosengren",
+      "manager_role": "TF Rektor Distans",
+      "manager_phone": "0701644228",
+      "manager_email": "emma.rosengren@talenti.se",
+      "first_seen": "2026-11-09T13:36:15.136Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31702683",
+      "headline": "Biståndshandläggare SoL ",
+      "employer": "Tierps kommun",
+      "municipality": "Tierp",
+      "region": "Uppsala län",
+      "category": "Biståndsbedömare",
+      "publication_date": "2026-11-09T09:50:10",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31702683",
+      "manager_name": "Andreas   Örnehag",
+      "manager_role": "Enhetschef Myndighet",
+      "manager_phone": "+46293218060",
+      "manager_email": "andreas.ornehag@tierp.se",
+      "first_seen": "2026-11-09T13:36:15.136Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31703138",
+      "headline": "Skolkurator",
+      "employer": "Sävsjö kommun",
+      "municipality": "Sävsjö",
+      "region": "Jönköpings län",
+      "category": "Kurator",
+      "publication_date": "2026-11-09T10:45:15",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31703138",
+      "manager_name": "Susanne   Johansson",
+      "manager_role": "Rektor Vallsjöskolan",
+      "manager_phone": "+4638215291",
+      "manager_email": "susanne.johansson1@savsjo.se",
+      "first_seen": "2026-11-09T13:36:15.136Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31704581",
+      "headline": "Biståndshandläggare till Hemgångstödet",
+      "employer": "Kristianstads kommun",
+      "municipality": "Kristianstad",
+      "region": "Skåne län",
+      "category": "Biståndsbedömare",
+      "publication_date": "2026-11-09T13:15:11",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31704581",
+      "manager_name": "Marketa   Svitac",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4644135246",
+      "manager_email": null,
+      "first_seen": "2026-11-09T13:36:15.136Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31705034",
+      "headline": "Behandlingssekreterare avdelning Karlsvik, Höör.",
+      "employer": "Statens Institutionsstyrelse",
+      "municipality": "Höör",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-09T13:52:29",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31705034",
+      "manager_name": "Jermaine Rono",
+      "manager_role": "Enhetschef Karlsvik",
+      "manager_phone": "+46104535451",
+      "manager_email": "Jeramine.Rono@stat-inst.se",
+      "first_seen": "2026-11-12T13:31:10.653Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31705167",
+      "headline": "Socialsekreterare ekonomiskt bistånd ",
+      "employer": "Knivsta kommun",
+      "municipality": "Knivsta",
+      "region": "Uppsala län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-09T14:05:16",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31705167",
+      "manager_name": "Sonnia   Frogvall",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4618347097",
+      "manager_email": "sonnia.frogvall@knivsta.se",
+      "first_seen": "2026-11-09T13:36:15.136Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31706504",
+      "headline": "Frivårdsinspektör till Frivården Norrköping med inriktning program",
+      "employer": "Kriminalvården",
+      "municipality": "Norrköping",
+      "region": "Östergötlands län",
+      "category": "Övrigt socialt arbete",
+      "publication_date": "2026-11-09T16:25:26",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31706504",
+      "manager_name": "Alicia Jensen",
+      "manager_role": "T.f Kriminalvårdsinspektör",
+      "manager_phone": null,
+      "manager_email": "Alicia.jensen@kriminalvarden.se",
+      "first_seen": "2026-11-10T13:13:43.320Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31706981",
+      "headline": "Student Care Coordinator",
+      "employer": "Internationella Engelska Skolan i Sverige AB",
+      "municipality": "Upplands Väsby",
+      "region": "Stockholms län",
+      "category": "Kurator",
+      "publication_date": "2026-11-09T17:59:15",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31706981",
+      "manager_name": "Kristoffer Johansson",
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": "kristoffer.johansson.vasby@engelska.se",
+      "first_seen": "2026-11-10T13:13:43.320Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31709150",
+      "headline": "Kurator 20-30 %",
+      "employer": "Edukatus Alliance AB",
+      "municipality": "Malmö",
+      "region": "Skåne län",
+      "category": "Kurator",
+      "publication_date": "2026-11-10T11:48:15",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31709150",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-10T13:13:43.320Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31711181",
+      "headline": "Kurator till kombinationstjänst som rehabiliteringskoordinator i Neuroteam",
+      "employer": "REGION STOCKHOLM",
+      "municipality": "Sundbyberg",
+      "region": "Stockholms län",
+      "category": "Kurator",
+      "publication_date": "2026-11-10T14:40:21",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31711181",
+      "manager_name": "Johanna Elnäs",
+      "manager_role": "Enhetschef",
+      "manager_phone": "08-12345604",
+      "manager_email": "johanna.elnas@regionstockholm.se",
+      "first_seen": "2026-11-11T12:24:57.812Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31712243",
+      "headline": "Biståndshandläggare vikariat 100%",
+      "employer": "Töreboda kommun",
+      "municipality": "Töreboda",
+      "region": "Västra Götalands län",
+      "category": "Biståndsbedömare",
+      "publication_date": "2026-11-10T16:00:31",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31712243",
+      "manager_name": "Johanna   Carlsson",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4650618022",
+      "manager_email": "johanna.carlsson@toreboda.se",
+      "first_seen": "2026-11-11T12:24:57.812Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31714864",
+      "headline": "Socialsekreterare till Barn och familj, Krokoms kommun",
+      "employer": "Krokoms kommun",
+      "municipality": "Krokom",
+      "region": "Jämtlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-11T09:50:54",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31714864",
+      "manager_name": "Marie Hermansson",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4664016344",
+      "manager_email": "marie.hermansson@krokom.se",
+      "first_seen": "2026-11-11T12:24:57.812Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31716576",
+      "headline": "Skolkurator till Särö skola",
+      "employer": "Kungsbacka kommun",
+      "municipality": "Kungsbacka",
+      "region": "Hallands län",
+      "category": "Kurator",
+      "publication_date": "2026-11-11T13:14:10",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31716576",
+      "manager_name": "Patricia Hasselfors",
+      "manager_role": "rektor",
+      "manager_phone": "0300-835455",
+      "manager_email": "patricia.hasselfors@kungsbacka.se",
+      "first_seen": "2026-11-11T12:24:57.812Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31717488",
+      "headline": "Integration specialist (Stockholm)",
+      "employer": "Soros Consulting AB",
+      "municipality": "Stockholm",
+      "region": "Stockholms län",
+      "category": "Övrigt socialt arbete",
+      "publication_date": "2026-11-11T14:51:50",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31717488",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-12T13:31:10.653Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31719326",
+      "headline": "Vikarierande biståndshandläggare sökes till Eslövs Kommun ",
+      "employer": "Eslövs kommun",
+      "municipality": "Eslöv",
+      "region": "Skåne län",
+      "category": "Biståndsbedömare",
+      "publication_date": "2026-11-12T01:35:12",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31719326",
+      "manager_name": "Anna   Lena Malmborg",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4641362478",
+      "manager_email": "anna-lena.malmborg@eslov.se",
+      "first_seen": "2026-11-12T13:31:10.653Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31719634",
+      "headline": "SSPF-koordinator",
+      "employer": "Karlshamns kommun",
+      "municipality": "Karlshamn",
+      "region": "Blekinge län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-12T08:02:30",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31719634",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-12T13:31:10.653Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31722596",
+      "headline": "Teamledare till individ- och familjeomsorgens vuxenenhet i Arboga",
+      "employer": "Arboga kommun",
+      "municipality": "Arboga",
+      "region": "Västmanlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-12T14:45:06",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31722596",
+      "manager_name": "Kamilla   Larsson",
+      "manager_role": "Biträdande verksamhetschef",
+      "manager_phone": "+4658987102",
+      "manager_email": null,
+      "first_seen": "2026-11-13T12:51:09.329Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31723254",
+      "headline": "Socialsekreterare mottagning barn och familjegruppen",
+      "employer": "Smedjebackens kommun",
+      "municipality": "Smedjebacken",
+      "region": "Dalarnas län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-12T15:56:44",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31723254",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-13T12:51:09.329Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31724552",
+      "headline": "Socialsekreterare till ungdomsenhet (10-20 år) inom BoU",
+      "employer": "Stockholms kommun",
+      "municipality": "Stockholm",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-13T00:00:10",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31724552",
+      "manager_name": "Therese Leuchovius",
+      "manager_role": "Enhetschef",
+      "manager_phone": null,
+      "manager_email": "therese.leuchovius@stockholm.se",
+      "first_seen": "2026-11-13T12:51:09.329Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31725564",
+      "headline": "Socialsekreterare till Placeringsenheten, Individ- och familjeomsorgen",
+      "employer": "Oskarshamns kommun",
+      "municipality": "Oskarshamn",
+      "region": "Kalmar län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-13T09:10:18",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31725564",
+      "manager_name": "Ana   Becovic",
+      "manager_role": "Enhetschef IFO",
+      "manager_phone": "+46103560000",
+      "manager_email": "ana.becovic@oskarshamn.se",
+      "first_seen": "2026-11-13T12:51:09.329Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31725900",
+      "headline": "Familjehemssekreterare",
+      "employer": "Gnesta kommun",
+      "municipality": "Gnesta",
+      "region": "Södermanlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-13T09:55:05",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31725900",
+      "manager_name": "Sofia   Winqvist",
+      "manager_role": "Biträdande enhetschef",
+      "manager_phone": "+46158275864",
+      "manager_email": "sofia.winqvist@gnesta.se",
+      "first_seen": "2026-11-13T12:51:09.329Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31727684",
+      "headline": "Socialsekreterare - handläggarnära stöd, vikariat",
+      "employer": "Stockholms kommun",
+      "municipality": "Stockholm",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-13T13:23:28",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31727684",
+      "manager_name": "Maria Gordon",
+      "manager_role": "enhetschef",
+      "manager_phone": "08-50823395",
+      "manager_email": "maria.gordon@stockholm.se",
+      "first_seen": "2026-11-13T12:51:09.329Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31728542",
+      "headline": "Familjebehandlare till skolsocialt team",
+      "employer": "Lunds kommun",
+      "municipality": "Lund",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-13T14:33:12",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31728542",
+      "manager_name": "Jens Ebbesson",
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": "jens.ebbesson@lund.se",
+      "first_seen": "2026-11-14T11:55:26.232Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31732477",
+      "headline": "Socialsekreterare till Mottaget för Försörjningsstöd",
+      "employer": "GÖTEBORGS KOMMUN",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-16T00:00:46",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31732477",
+      "manager_name": "Zerian Kader",
+      "manager_role": "Enhetschef",
+      "manager_phone": "031-3665933",
+      "manager_email": "zerian.mohamad.kader@socialhisingen.goteborg.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31732642",
+      "headline": "Kurator till barn- och ungdomshabiliteringen ",
+      "employer": "REGION GÄVLEBORG",
+      "municipality": "Hudiksvall",
+      "region": "Gävleborgs län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-16T01:35:24",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31732642",
+      "manager_name": "Jessica   Vilhelmsson",
+      "manager_role": "vårdenhetschef",
+      "manager_phone": "072-455454121",
+      "manager_email": "jessica.vilhelmsson@regiongavleborg.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31732646",
+      "headline": "Socialsekreterare till Försörjningsstöd",
+      "employer": "Lindesbergs kommun",
+      "municipality": "Lindesberg",
+      "region": "Örebro län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-16T01:35:25",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31732646",
+      "manager_name": "Johanna   Stunz",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4658181121",
+      "manager_email": "johanna.stunz@lindesberg.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31732662",
+      "headline": "Personligt ombud, deltid 50%",
+      "employer": "Lapplands Kommunalförbund",
+      "municipality": "Kiruna",
+      "region": "Norrbottens län",
+      "category": "Övrigt socialt arbete",
+      "publication_date": "2026-11-16T01:35:33",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31732662",
+      "manager_name": "Maj-Lis   Ejderlöf",
+      "manager_role": "Förbundschef",
+      "manager_phone": "+46101437038",
+      "manager_email": "maj-lis.ejderlof@lapplands.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31732874",
+      "headline": "Skolkurator till Partille kommun - ett stenkast från Göteborg!",
+      "employer": "Partille kommun",
+      "municipality": "Partille",
+      "region": "Västra Götalands län",
+      "category": "Kurator",
+      "publication_date": "2026-11-16T08:02:08",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31732874",
+      "manager_name": "Annika Liliebladh Nilsson",
+      "manager_role": "Enhetschef Elevhälsan",
+      "manager_phone": "031-3922010",
+      "manager_email": null,
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31732943",
+      "headline": "Kurator till Psykiatrisk Mottagning B, Örnsköldsvik",
+      "employer": "REGION VÄSTERNORRLAND",
+      "municipality": "Örnsköldsvik",
+      "region": "Västernorrlands län",
+      "category": "Kurator",
+      "publication_date": "2026-11-16T08:07:21",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31732943",
+      "manager_name": "Amanda Englund",
+      "manager_role": "Rekryterande chef",
+      "manager_phone": "+4666089747",
+      "manager_email": "amanda.englund@rvn.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31733424",
+      "headline": "Vi söker nya socialsekreterare till funktionsstöd på Hisingen!",
+      "employer": "GÖTEBORGS KOMMUN",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-16T09:10:07",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31733424",
+      "manager_name": "Susanne Bergqvist",
+      "manager_role": "Enhetschef (Vuxen LSS)",
+      "manager_phone": "0313668830",
+      "manager_email": "susanne.bergqvist@funktionsstod.goteborg.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31733532",
+      "headline": "Skolkurator till Talldungeskolan",
+      "employer": "GÖTEBORGS KOMMUN",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Kurator",
+      "publication_date": "2026-11-16T09:22:35",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31733532",
+      "manager_name": "Charlotte Löverdal",
+      "manager_role": "Biträdande rektor",
+      "manager_phone": null,
+      "manager_email": "charlotte.loverdal@grundskola.goteborg.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31734116",
+      "headline": "Kurator till Emmaskolan F-3 och Nytorpsskolan 4-9",
+      "employer": "GÖTEBORGS KOMMUN",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Kurator",
+      "publication_date": "2026-11-16T10:12:56",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31734116",
+      "manager_name": "Jonas Forsberg",
+      "manager_role": "Rektor",
+      "manager_phone": null,
+      "manager_email": "jonas.forsberg@grundskola.goteborg.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31734321",
+      "headline": "Socialsekreterare ekonomiskt bistånd",
+      "employer": "Åstorps kommun",
+      "municipality": "Åstorp",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-16T10:20:17",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31734321",
+      "manager_name": "Tove   Danielsson",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+464264262",
+      "manager_email": "tove.danielsson@astorp.se",
+      "first_seen": "2026-11-16T13:20:35.390Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31736662",
+      "headline": "Kurator till Beroendevård i Lund",
+      "employer": "REGION SKÅNE",
+      "municipality": "Lund",
+      "region": "Skåne län",
+      "category": "Kurator",
+      "publication_date": "2026-11-16T14:35:14",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31736662",
+      "manager_name": "John   Galin",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4646173502",
+      "manager_email": "john.galin@skane.se",
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31738216",
+      "headline": "Medarbetare till skolsocialt team",
+      "employer": "Åstorps kommun",
+      "municipality": "Åstorp",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-16T17:05:05",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31738216",
+      "manager_name": "Annelouise   Lindqvist Eckerström",
+      "manager_role": "Verksamhetschef Centrala resursenheten",
+      "manager_phone": "+464264053",
+      "manager_email": "annelouise.eckerstrom@astorp.se",
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31738642",
+      "headline": "Socialsekreterare till Barn och familj, Väster Innerstaden",
+      "employer": "Malmö kommun",
+      "municipality": "Malmö",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-16T20:38:49",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31738642",
+      "manager_name": "Monica Bengtsson",
+      "manager_role": "Sektionschef",
+      "manager_phone": "+46733631832",
+      "manager_email": "monica.bengtsson@malmo.se",
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31739321",
+      "headline": "Socialsekreterare till mottagningsenheten Barn och Unga ",
+      "employer": "Järfälla kommun",
+      "municipality": "Järfälla",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-17T08:25:07",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31739321",
+      "manager_name": "Catharina   Frestro",
+      "manager_role": "Enhetschef Mottagningsenheten",
+      "manager_phone": "+46858028030",
+      "manager_email": "catharina.frestro@jarfalla.se",
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31739644",
+      "headline": "Kurator till skyddat boende (HVB)  Unga Kvinnors Värn",
+      "employer": "Stiftelsen Unga Kvinnors Värn",
+      "municipality": "Stockholm",
+      "region": "Stockholms län",
+      "category": "Kurator",
+      "publication_date": "2026-11-17T09:08:05",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31739644",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31740432",
+      "headline": "Vikariat - Kurator på 80% till Skårsskolan",
+      "employer": "GÖTEBORGS KOMMUN",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Kurator",
+      "publication_date": "2026-11-17T10:27:51",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31740432",
+      "manager_name": "Pia Skålberg Karlsson",
+      "manager_role": "Rektor",
+      "manager_phone": null,
+      "manager_email": "pia.skalberg.karlsson@grundskola.goteborg.se",
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31741487",
+      "headline": "LSS och socialpsykiatri söker socialsekreterare",
+      "employer": "Stenungsunds kommun",
+      "municipality": "Stenungsund",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-17T12:20:09",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31741487",
+      "manager_name": "Susanne   Vinqvist",
+      "manager_role": "Enhetschef Biståndsenheten",
+      "manager_phone": "+46303738141",
+      "manager_email": "susanne.vinqvist@stenungsund.se",
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31741798",
+      "headline": "Socialsekreterare till Mottaget -vikariat",
+      "employer": "Härryda kommun",
+      "municipality": "Härryda",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-17T13:05:09",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31741798",
+      "manager_name": "Pernilla   Johansson",
+      "manager_role": "Enhetschef Utredning och skydd",
+      "manager_phone": "+46317248793",
+      "manager_email": "pernilla.johansson@harryda.se",
+      "first_seen": "2026-11-17T14:05:35.672Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31743887",
+      "headline": "Barnsekreterare till familjehemsvården i Skarpnäck, vikariat 1 år",
+      "employer": "Stockholms kommun",
+      "municipality": "Stockholm",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-17T16:24:55",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31743887",
+      "manager_name": "Jane Christensen",
+      "manager_role": "Enhetschef",
+      "manager_phone": "08-50815139",
+      "manager_email": "jane.christensen@stockholm.se",
+      "first_seen": "2026-11-18T13:39:20.908Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31745400",
+      "headline": "Skolkurator till Almunge skola",
+      "employer": "Uppsala kommun",
+      "municipality": "Uppsala",
+      "region": "Uppsala län",
+      "category": "Kurator",
+      "publication_date": "2026-11-18T09:00:24",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31745400",
+      "manager_name": "Bodil   Eriksson",
+      "manager_role": "Rektor",
+      "manager_phone": "+46174270024",
+      "manager_email": null,
+      "first_seen": "2026-11-18T13:39:20.908Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31749422",
+      "headline": "Teamledare på Enheten för utredning och handläggning",
+      "employer": "Trollhättans kommun",
+      "municipality": "Trollhättan",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-18T16:17:48",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31749422",
+      "manager_name": "Malin Söderqvist",
+      "manager_role": "Enhetschef",
+      "manager_phone": "0520-497028",
+      "manager_email": null,
+      "first_seen": "2026-11-19T14:06:08.139Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31764750",
+      "headline": "Barnsekreterare till placeringsgrupp – Blekinge län",
+      "employer": "Bemannia AB (publ.)",
+      "municipality": "Ronneby",
+      "region": "Blekinge län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-23T09:40:43",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31764750",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-23T15:39:48.647Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31766471",
+      "headline": "Socialsekreterare ekonomiskt bistånd – Gävleborgs län",
+      "employer": "Bemannia AB (publ.)",
+      "municipality": "Hudiksvall",
+      "region": "Gävleborgs län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-23T12:53:56",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31766471",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-23T15:39:48.647Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31779892",
+      "headline": "Socionom i Bräcke",
+      "employer": "Ofelia Vård AB",
+      "municipality": "Bräcke",
+      "region": "Jämtlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-26T08:35:42",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31779892",
+      "manager_name": "Anette Örjestam",
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": "info@ofelia.se",
+      "first_seen": "2026-11-26T14:42:31.068Z",
+      "last_seen": "2026-11-30T16:33:24.117Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31782010",
+      "headline": "Barnsekreterare - Ronneby kommun",
+      "employer": "Kraftsam Rekrytering & Bemanning AB",
+      "municipality": "Ronneby",
+      "region": "Blekinge län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-26T13:02:32",
+      "application_deadline": "2026-11-30T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31782010",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-26T14:42:31.068Z",
+      "last_seen": "2026-11-29T13:56:46.346Z",
+      "days_since_expiry": 3
+    },
     {
       "id": "31572996",
       "headline": "Samordnare Lärcentrum VBU",
@@ -17,7 +1421,7 @@
       "manager_email": null,
       "first_seen": "2026-10-09T11:38:31.349Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31617723",
@@ -35,7 +1439,7 @@
       "manager_email": "helen.boberg@boxholm.se",
       "first_seen": "2026-10-20T09:47:42.656Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31639591",
@@ -53,7 +1457,7 @@
       "manager_email": null,
       "first_seen": "2026-10-24T09:17:15.007Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31648505",
@@ -71,7 +1475,7 @@
       "manager_email": null,
       "first_seen": "2026-10-27T10:11:32.675Z",
       "last_seen": "2026-11-09T13:36:15.136Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31653638",
@@ -89,7 +1493,7 @@
       "manager_email": null,
       "first_seen": "2026-10-28T10:57:21.033Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31656422",
@@ -107,7 +1511,7 @@
       "manager_email": null,
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31657710",
@@ -125,7 +1529,7 @@
       "manager_email": "linus.hansen@stat-inst.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31658421",
@@ -143,7 +1547,7 @@
       "manager_email": "malin.gyll@norrtalje.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31660287",
@@ -161,7 +1565,7 @@
       "manager_email": "anna-karin.raden@dalsed.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31663308",
@@ -179,7 +1583,7 @@
       "manager_email": null,
       "first_seen": "2026-10-30T11:10:03.636Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31663891",
@@ -197,7 +1601,7 @@
       "manager_email": "maya.johansson@gnosjo.se",
       "first_seen": "2026-10-30T11:10:03.636Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31664753",
@@ -215,7 +1619,7 @@
       "manager_email": "michael.karlsson@stat-inst.se",
       "first_seen": "2026-10-30T11:10:03.636Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31667369",
@@ -233,7 +1637,7 @@
       "manager_email": "gunilla.andersson-gards@forshaga.se",
       "first_seen": "2026-10-31T10:43:04.645Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31675519",
@@ -251,7 +1655,7 @@
       "manager_email": "malin.elwinger@taby.se",
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31676528",
@@ -269,7 +1673,7 @@
       "manager_email": null,
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31680239",
@@ -287,7 +1691,7 @@
       "manager_email": "emelie.palmer@elisabethgarden.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31687610",
@@ -305,7 +1709,7 @@
       "manager_email": "julia.gammelgard@falun.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31689413",
@@ -323,7 +1727,7 @@
       "manager_email": null,
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31690282",
@@ -341,7 +1745,7 @@
       "manager_email": null,
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31690733",
@@ -359,7 +1763,7 @@
       "manager_email": "jenny.demervall@kungsor.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31693223",
@@ -377,7 +1781,7 @@
       "manager_email": null,
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31693292",
@@ -395,7 +1799,7 @@
       "manager_email": "caroline.elmar@regionostergotland.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31694247",
@@ -413,7 +1817,7 @@
       "manager_email": null,
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31695298",
@@ -431,7 +1835,7 @@
       "manager_email": null,
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31695582",
@@ -449,7 +1853,7 @@
       "manager_email": "ann-charlotte.jalakas@nynashamn.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31698186",
@@ -467,7 +1871,7 @@
       "manager_email": "karin.enestig@skara.se",
       "first_seen": "2026-11-07T11:29:53.729Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31699169",
@@ -485,7 +1889,7 @@
       "manager_email": "anna.borjesson@socialnordost.goteborg.se",
       "first_seen": "2026-11-07T11:29:53.729Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31701464",
@@ -503,7 +1907,7 @@
       "manager_email": "charlotta.hall.pilfalk@skovde.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31709109",
@@ -521,7 +1925,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31710379",
@@ -539,7 +1943,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31710382",
@@ -557,7 +1961,7 @@
       "manager_email": "asa.johansson2@varberg.se",
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31710664",
@@ -575,7 +1979,7 @@
       "manager_email": "Anna.Friberg@jarfalla.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31711887",
@@ -593,7 +1997,7 @@
       "manager_email": "marie.edbom@mora.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31712420",
@@ -611,7 +2015,7 @@
       "manager_email": "julia.sigvardsdotter@halmstad.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31712619",
@@ -629,7 +2033,7 @@
       "manager_email": "lina.wertheimer@varnamo.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31715610",
@@ -647,7 +2051,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31716197",
@@ -665,7 +2069,7 @@
       "manager_email": "jessica.bergman@hjo.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31716243",
@@ -683,7 +2087,7 @@
       "manager_email": "annica.moller@eskilstuna.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31718229",
@@ -701,7 +2105,7 @@
       "manager_email": null,
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31720464",
@@ -719,7 +2123,7 @@
       "manager_email": "stefan.johnsson@bjuv.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31721643",
@@ -737,7 +2141,7 @@
       "manager_email": "sofia.ljungberg@lund.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31721938",
@@ -755,7 +2159,7 @@
       "manager_email": null,
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31725113",
@@ -773,7 +2177,7 @@
       "manager_email": "karlenin.mejia@malmo.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31726496",
@@ -791,7 +2195,7 @@
       "manager_email": null,
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31726904",
@@ -809,7 +2213,7 @@
       "manager_email": "anna-karin.raden@dalsed.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31727038",
@@ -827,7 +2231,7 @@
       "manager_email": null,
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31729244",
@@ -845,7 +2249,7 @@
       "manager_email": "karin.svensson1@hoor.se",
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31729336",
@@ -863,7 +2267,7 @@
       "manager_email": "moa.lovdahl@regionvasterbotten.se",
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31729676",
@@ -881,7 +2285,7 @@
       "manager_email": "daniel.bjorketun@hoglandet.se",
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31734426",
@@ -899,7 +2303,7 @@
       "manager_email": null,
       "first_seen": "2026-11-16T13:20:35.390Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31736734",
@@ -917,7 +2321,7 @@
       "manager_email": "gabrielle.gillhover@regionstockholm.se",
       "first_seen": "2026-11-17T14:05:35.672Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31739649",
@@ -935,7 +2339,7 @@
       "manager_email": "evelina.sjogren@nordmaling.se",
       "first_seen": "2026-11-17T14:05:35.672Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31741417",
@@ -953,7 +2357,7 @@
       "manager_email": null,
       "first_seen": "2026-11-17T14:05:35.672Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31741814",
@@ -971,7 +2375,7 @@
       "manager_email": "personalenheten@hylte.se",
       "first_seen": "2026-11-17T14:05:35.672Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31742519",
@@ -989,7 +2393,7 @@
       "manager_email": "mikaela.suvanto@vasteras.se",
       "first_seen": "2026-11-17T14:05:35.672Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31750558",
@@ -1007,7 +2411,7 @@
       "manager_email": "johan.nilsson4@helsingborg.se",
       "first_seen": "2026-11-19T14:06:08.139Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31750560",
@@ -1025,7 +2429,7 @@
       "manager_email": "johan.nilsson4@helsingborg.se",
       "first_seen": "2026-11-19T14:06:08.139Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31752775",
@@ -1043,7 +2447,7 @@
       "manager_email": "rekrytering@almia.se",
       "first_seen": "2026-11-19T14:06:08.139Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31752781",
@@ -1061,7 +2465,7 @@
       "manager_email": "rekrytering@almia.se",
       "first_seen": "2026-11-19T14:06:08.139Z",
       "last_seen": "2026-11-29T13:56:46.346Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31527074",
@@ -1079,7 +2483,7 @@
       "manager_email": "cecilia.gotborg@ptj.se",
       "first_seen": "2026-09-28T11:25:42.157Z",
       "last_seen": "2026-11-28T13:51:55.578Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31656018",
@@ -1097,7 +2501,7 @@
       "manager_email": "anna.parsmark@hudiksvall.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-28T13:51:55.578Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31663204",
@@ -1115,7 +2519,7 @@
       "manager_email": "info@viraliv.se",
       "first_seen": "2026-10-30T11:10:03.636Z",
       "last_seen": "2026-11-28T13:51:55.578Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31663468",
@@ -1133,7 +2537,7 @@
       "manager_email": "mehrako.masifi@familiaris.se",
       "first_seen": "2026-10-30T11:10:03.636Z",
       "last_seen": "2026-11-28T13:51:55.578Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31687037",
@@ -1151,7 +2555,7 @@
       "manager_email": "maja.malmgren@varmdo.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-28T13:51:55.578Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31619062",
@@ -1169,7 +2573,7 @@
       "manager_email": "parham.zadeh@areso.se",
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31649693",
@@ -1187,7 +2591,7 @@
       "manager_email": null,
       "first_seen": "2026-10-28T10:57:21.033Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31652213",
@@ -1205,7 +2609,7 @@
       "manager_email": null,
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-19T14:06:08.139Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31654300",
@@ -1223,7 +2627,7 @@
       "manager_email": null,
       "first_seen": "2026-10-28T10:57:21.033Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31656063",
@@ -1241,7 +2645,7 @@
       "manager_email": null,
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-19T14:06:08.139Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31656078",
@@ -1259,7 +2663,7 @@
       "manager_email": null,
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-19T14:06:08.139Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31656086",
@@ -1277,7 +2681,7 @@
       "manager_email": null,
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-19T14:06:08.139Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31656110",
@@ -1295,7 +2699,7 @@
       "manager_email": null,
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-19T14:06:08.139Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31656147",
@@ -1313,7 +2717,7 @@
       "manager_email": null,
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-19T14:06:08.139Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31657136",
@@ -1331,7 +2735,7 @@
       "manager_email": "kicki.hofling@upplandsvasby.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31663876",
@@ -1349,7 +2753,7 @@
       "manager_email": "anna.bergevi@bjuv.se",
       "first_seen": "2026-10-30T11:10:03.636Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31685881",
@@ -1367,7 +2771,7 @@
       "manager_email": null,
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31686197",
@@ -1385,7 +2789,7 @@
       "manager_email": "melissa.valencia@haninge.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31687699",
@@ -1403,7 +2807,7 @@
       "manager_email": "helen.boberg@boxholm.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31693886",
@@ -1421,7 +2825,7 @@
       "manager_email": "jenny.olsson@alingsas.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31695142",
@@ -1439,7 +2843,7 @@
       "manager_email": "liselotte.derestam@kriminalvarden.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31704976",
@@ -1457,7 +2861,7 @@
       "manager_email": "jenny.johnsson@heby.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31705969",
@@ -1475,7 +2879,7 @@
       "manager_email": "caroline.nylund@sundbyberg.se",
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31714927",
@@ -1493,7 +2897,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31724953",
@@ -1511,7 +2915,7 @@
       "manager_email": "carina.eriksson@kramfors.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31727506",
@@ -1529,7 +2933,7 @@
       "manager_email": "martin.eklund@linkoping.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31727546",
@@ -1547,7 +2951,7 @@
       "manager_email": "monica.ask@ystad.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31727927",
@@ -1565,7 +2969,7 @@
       "manager_email": "petter.olofsson@stockholm.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31728616",
@@ -1583,7 +2987,7 @@
       "manager_email": "anna.falk@katrineholm.se",
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31728907",
@@ -1601,7 +3005,7 @@
       "manager_email": null,
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31729252",
@@ -1619,7 +3023,7 @@
       "manager_email": null,
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31730328",
@@ -1637,7 +3041,7 @@
       "manager_email": "christer.vargfjall@socialnordost.goteborg.se",
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31730472",
@@ -1655,7 +3059,7 @@
       "manager_email": "greger.blomgren@botkyrka.se",
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31748417",
@@ -1673,7 +3077,7 @@
       "manager_email": null,
       "first_seen": "2026-11-18T13:39:20.908Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31754313",
@@ -1691,7 +3095,7 @@
       "manager_email": null,
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-11-27T14:40:37.357Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31647441",
@@ -1709,7 +3113,7 @@
       "manager_email": "erika.lund.ertzgaard@regionostergotland.se",
       "first_seen": "2026-10-27T10:11:32.675Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31648106",
@@ -1727,7 +3131,7 @@
       "manager_email": "neethi.gopinadh@agile.nu",
       "first_seen": "2026-10-27T10:11:32.675Z",
       "last_seen": "2026-10-29T11:17:10.095Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31666796",
@@ -1745,7 +3149,7 @@
       "manager_email": null,
       "first_seen": "2026-10-31T10:43:04.645Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31691687",
@@ -1763,7 +3167,7 @@
       "manager_email": "Hanna.Rehnberg@dedicare.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31703395",
@@ -1781,7 +3185,7 @@
       "manager_email": "anna.enders@haninge.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31714335",
@@ -1799,7 +3203,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31716911",
@@ -1817,7 +3221,7 @@
       "manager_email": "maria.lindberg@harnosand.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31718363",
@@ -1835,7 +3239,7 @@
       "manager_email": null,
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31719258",
@@ -1853,7 +3257,7 @@
       "manager_email": "sissel.larberg.eriksson@socialsydvast.goteborg.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31719334",
@@ -1871,7 +3275,7 @@
       "manager_email": "helene.strandberg.martensson@regionvasterbotten.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31719881",
@@ -1889,7 +3293,7 @@
       "manager_email": "anna.2.eriksson@socialhisingen.goteborg.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31721279",
@@ -1907,7 +3311,7 @@
       "manager_email": null,
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31726840",
@@ -1925,7 +3329,7 @@
       "manager_email": "joachim.andersson@trelleborg.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31727942",
@@ -1943,7 +3347,7 @@
       "manager_email": "anna-lena.wallin@harryda.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31729376",
@@ -1961,7 +3365,7 @@
       "manager_email": null,
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31736304",
@@ -1979,7 +3383,7 @@
       "manager_email": null,
       "first_seen": "2026-11-16T13:20:35.390Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31739078",
@@ -1997,7 +3401,7 @@
       "manager_email": "hannah.gronstedt.kristiansson@lidingo.se",
       "first_seen": "2026-11-17T14:05:35.672Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31754352",
@@ -2015,7 +3419,7 @@
       "manager_email": null,
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31754430",
@@ -2033,7 +3437,7 @@
       "manager_email": null,
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31757566",
@@ -2051,7 +3455,7 @@
       "manager_email": null,
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-11-26T14:42:31.068Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31647406",
@@ -2069,7 +3473,7 @@
       "manager_email": "angelica.kandalina@essensa.nu",
       "first_seen": "2026-10-27T10:11:32.675Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31657741",
@@ -2087,7 +3491,7 @@
       "manager_email": "Victoria.Anderberg@helsingborg.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31659762",
@@ -2105,7 +3509,7 @@
       "manager_email": "jannicka.bark@gagnef.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31660130",
@@ -2123,7 +3527,7 @@
       "manager_email": "Jannicka.bark@gagnef.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31660432",
@@ -2141,7 +3545,7 @@
       "manager_email": "Kristin.Bustad@gagnef.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31660458",
@@ -2159,7 +3563,7 @@
       "manager_email": "Jannicka.Bark@gagnef.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31680684",
@@ -2177,7 +3581,7 @@
       "manager_email": null,
       "first_seen": "2026-11-04T12:46:10.193Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31682947",
@@ -2195,7 +3599,7 @@
       "manager_email": "linda.lindgren@vastervik.se",
       "first_seen": "2026-11-04T12:46:10.193Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31683437",
@@ -2213,7 +3617,7 @@
       "manager_email": "liselotte.derestam@kriminalvarden.se",
       "first_seen": "2026-11-04T12:46:10.193Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31683480",
@@ -2231,7 +3635,7 @@
       "manager_email": "Liselotte.derestam@kriminalvarden.se",
       "first_seen": "2026-11-04T12:46:10.193Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31684094",
@@ -2249,7 +3653,7 @@
       "manager_email": null,
       "first_seen": "2026-11-04T12:46:10.193Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31684934",
@@ -2267,7 +3671,7 @@
       "manager_email": "sofia.ludvigsson@kfkl.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31685045",
@@ -2285,7 +3689,7 @@
       "manager_email": "ingmarie.andersson@vetlanda.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31685118",
@@ -2303,7 +3707,7 @@
       "manager_email": "minna.brandstrom@mariestad.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31685120",
@@ -2321,7 +3725,7 @@
       "manager_email": "malin.cederholm@vetlanda.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31686399",
@@ -2339,7 +3743,7 @@
       "manager_email": null,
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31690175",
@@ -2357,7 +3761,7 @@
       "manager_email": "ylva.akerman-wallmark@regionstockholm.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31713733",
@@ -2375,7 +3779,7 @@
       "manager_email": "petra.lycke@lekeberg.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31713952",
@@ -2393,7 +3797,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31714395",
@@ -2411,7 +3815,7 @@
       "manager_email": "ulrika.jonsson@stockholm.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31715557",
@@ -2429,7 +3833,7 @@
       "manager_email": "fariba.farahani@educ.goteborg.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31715577",
@@ -2447,7 +3851,7 @@
       "manager_email": "jennifer.fredin@molndal.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31715647",
@@ -2465,7 +3869,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31716942",
@@ -2483,7 +3887,7 @@
       "manager_email": "kerstin.sahlgren@stockholm.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31717825",
@@ -2501,7 +3905,7 @@
       "manager_email": "caroline.haeffner@falun.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31718563",
@@ -2519,7 +3923,7 @@
       "manager_email": "louise.jansater@eskilstuna.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31721976",
@@ -2537,7 +3941,7 @@
       "manager_email": "francisco.perez@malmo.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31726793",
@@ -2555,7 +3959,7 @@
       "manager_email": null,
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31729988",
@@ -2573,7 +3977,7 @@
       "manager_email": "jennie.rickardsson@eskilstuna.se",
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31741787",
@@ -2591,7 +3995,7 @@
       "manager_email": "info@lakarakuten.se",
       "first_seen": "2026-11-17T14:05:35.672Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31754319",
@@ -2609,7 +4013,7 @@
       "manager_email": null,
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-11-25T15:16:47.129Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31605479",
@@ -2627,7 +4031,7 @@
       "manager_email": null,
       "first_seen": "2026-10-16T09:28:48.763Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31632694",
@@ -2645,7 +4049,7 @@
       "manager_email": "therese.broholm@toreboda.se",
       "first_seen": "2026-10-23T09:43:59.860Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31635835",
@@ -2663,7 +4067,7 @@
       "manager_email": "pernilla.jonasson@boras.se",
       "first_seen": "2026-10-23T09:43:59.860Z",
       "last_seen": "2026-10-25T09:33:53.727Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31643422",
@@ -2681,7 +4085,7 @@
       "manager_email": "pernilla.jonasson@boras.se",
       "first_seen": "2026-10-26T10:44:45.673Z",
       "last_seen": "2026-10-27T10:11:32.675Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31644792",
@@ -2699,7 +4103,7 @@
       "manager_email": null,
       "first_seen": "2026-10-27T10:11:32.675Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31677354",
@@ -2717,7 +4121,7 @@
       "manager_email": null,
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31677580",
@@ -2735,7 +4139,7 @@
       "manager_email": "lovisa.rengman@vingaker.se",
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31680778",
@@ -2753,7 +4157,7 @@
       "manager_email": null,
       "first_seen": "2026-11-04T12:46:10.193Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31686381",
@@ -2771,7 +4175,7 @@
       "manager_email": "jeanette.ohrlund@nassjo.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31697446",
@@ -2789,7 +4193,7 @@
       "manager_email": "ulrica.blomgren@sodertalje.se",
       "first_seen": "2026-11-07T11:29:53.729Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31702335",
@@ -2807,7 +4211,7 @@
       "manager_email": "jasna.jorgic@stockholm.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31707267",
@@ -2825,7 +4229,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31707281",
@@ -2843,7 +4247,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31707886",
@@ -2861,7 +4265,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31708416",
@@ -2879,7 +4283,7 @@
       "manager_email": "elinor.stjernsward@stockholm.se",
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31709586",
@@ -2897,7 +4301,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31710721",
@@ -2915,7 +4319,7 @@
       "manager_email": "Tina.svensson@tomelilla.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31710807",
@@ -2933,7 +4337,7 @@
       "manager_email": "stephani.chamoun@huddinge.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31712121",
@@ -2951,7 +4355,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31712247",
@@ -2969,7 +4373,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31712524",
@@ -2987,7 +4391,7 @@
       "manager_email": "martin.eklund@linkoping.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31712709",
@@ -3005,7 +4409,7 @@
       "manager_email": "anna.lundqvist@demokratimedborgarservice.goteborg.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31713100",
@@ -3023,7 +4427,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31713176",
@@ -3041,7 +4445,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31717123",
@@ -3059,7 +4463,7 @@
       "manager_email": "linda.svensson01@molndal.se",
       "first_seen": "2026-11-12T13:31:10.653Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31746609",
@@ -3077,7 +4481,7 @@
       "manager_email": "sam@vardix.se",
       "first_seen": "2026-11-18T13:39:20.908Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31749589",
@@ -3095,7 +4499,7 @@
       "manager_email": "jim.sandersson@svedala.se",
       "first_seen": "2026-11-19T14:06:08.139Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31750928",
@@ -3113,7 +4517,7 @@
       "manager_email": null,
       "first_seen": "2026-11-19T14:06:08.139Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31759089",
@@ -3131,7 +4535,7 @@
       "manager_email": "info@lakarakuten.se",
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-11-24T15:29:55.087Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31617839",
@@ -3149,7 +4553,7 @@
       "manager_email": "jeanette.fredriksson.ching@ornskoldsvik.se",
       "first_seen": "2026-10-20T09:47:42.656Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31635304",
@@ -3167,7 +4571,7 @@
       "manager_email": "annica.sundin@hellefors.se",
       "first_seen": "2026-10-23T09:43:59.860Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31638514",
@@ -3185,7 +4589,7 @@
       "manager_email": null,
       "first_seen": "2026-10-24T09:17:15.007Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31658588",
@@ -3203,7 +4607,7 @@
       "manager_email": "greger.hjelm@kungalv.se",
       "first_seen": "2026-10-29T11:17:10.095Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31670572",
@@ -3221,7 +4625,7 @@
       "manager_email": null,
       "first_seen": "2026-11-02T13:04:34.402Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31673537",
@@ -3239,7 +4643,7 @@
       "manager_email": "erik.pettersson@varnamo.se",
       "first_seen": "2026-11-02T13:04:34.402Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31673748",
@@ -3257,7 +4661,7 @@
       "manager_email": "josefine.maijala@hallstahammar.se",
       "first_seen": "2026-11-02T13:04:34.402Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31675620",
@@ -3275,7 +4679,7 @@
       "manager_email": null,
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-10T13:13:43.320Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31675625",
@@ -3293,7 +4697,7 @@
       "manager_email": null,
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-10T13:13:43.320Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31675646",
@@ -3311,7 +4715,7 @@
       "manager_email": null,
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-10T13:13:43.320Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31676524",
@@ -3329,7 +4733,7 @@
       "manager_email": null,
       "first_seen": "2026-11-03T12:36:07.428Z",
       "last_seen": "2026-11-06T12:42:45.733Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31680348",
@@ -3347,7 +4751,7 @@
       "manager_email": "susanna.kroon@ornskoldsvik.se",
       "first_seen": "2026-11-04T12:46:10.193Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31689583",
@@ -3365,7 +4769,7 @@
       "manager_email": "anna.calen@kristinehamn.se",
       "first_seen": "2026-11-05T12:55:03.031Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31690574",
@@ -3383,7 +4787,7 @@
       "manager_email": null,
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31694368",
@@ -3401,7 +4805,7 @@
       "manager_email": "angelina.lindstrand@malmo.se",
       "first_seen": "2026-11-06T12:42:45.733Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31697405",
@@ -3419,7 +4823,7 @@
       "manager_email": "åsa.berndtson@stockholm.se",
       "first_seen": "2026-11-07T11:29:53.729Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31697598",
@@ -3437,7 +4841,7 @@
       "manager_email": null,
       "first_seen": "2026-11-07T11:29:53.729Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31698391",
@@ -3455,7 +4859,7 @@
       "manager_email": "jessica.nordenvall@perstorp.se",
       "first_seen": "2026-11-07T11:29:53.729Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31701468",
@@ -3473,7 +4877,7 @@
       "manager_email": "isabelle.berkestad@kinda.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31701812",
@@ -3491,7 +4895,7 @@
       "manager_email": "mjolby@sverigeslarare.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31701949",
@@ -3509,7 +4913,7 @@
       "manager_email": "monica.ask@ystad.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31702346",
@@ -3527,7 +4931,7 @@
       "manager_email": "anette.stork-stjernstrom@huddinge.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31702420",
@@ -3545,7 +4949,7 @@
       "manager_email": "anette.stork-stjernstrom@huddinge.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31702558",
@@ -3563,7 +4967,7 @@
       "manager_email": "ismail.hassan.mohamed@stockholm.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31702570",
@@ -3581,7 +4985,7 @@
       "manager_email": "ismail.hassan.mohamed@stockholm.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31702721",
@@ -3599,7 +5003,7 @@
       "manager_email": null,
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31702869",
@@ -3617,7 +5021,7 @@
       "manager_email": "lina.eriksson@ornskoldsvik.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31703708",
@@ -3635,7 +5039,7 @@
       "manager_email": "ingela.wiberg@socialhisingen.goteborg.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31703864",
@@ -3653,7 +5057,7 @@
       "manager_email": "elin.forsen@socialcentrum.goteborg.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31703908",
@@ -3671,7 +5075,7 @@
       "manager_email": "jonas.bretan@vgregion.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31704989",
@@ -3689,7 +5093,7 @@
       "manager_email": "jonas.forsberg@grundskola.goteborg.se",
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31705318",
@@ -3707,7 +5111,7 @@
       "manager_email": null,
       "first_seen": "2026-11-09T13:36:15.136Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31706360",
@@ -3725,7 +5129,7 @@
       "manager_email": "sofia.faivre@forshaga.se",
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31706473",
@@ -3743,7 +5147,7 @@
       "manager_email": "daniela.jaconelli@varmdo.se",
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31706861",
@@ -3761,7 +5165,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31709511",
@@ -3779,7 +5183,7 @@
       "manager_email": null,
       "first_seen": "2026-11-10T13:13:43.320Z",
       "last_seen": "2026-11-15T12:28:54.438Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31710970",
@@ -3797,7 +5201,7 @@
       "manager_email": null,
       "first_seen": "2026-11-11T12:24:57.812Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31726592",
@@ -3815,7 +5219,7 @@
       "manager_email": "rekrytering@almia.se",
       "first_seen": "2026-11-13T12:51:09.329Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31733653",
@@ -3833,7 +5237,7 @@
       "manager_email": null,
       "first_seen": "2026-11-16T13:20:35.390Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31744136",
@@ -3851,7 +5255,7 @@
       "manager_email": null,
       "first_seen": "2026-11-18T13:39:20.908Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31745061",
@@ -3869,7 +5273,7 @@
       "manager_email": null,
       "first_seen": "2026-11-18T13:39:20.908Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31745482",
@@ -3887,1392 +5291,6 @@
       "manager_email": null,
       "first_seen": "2026-11-18T13:39:20.908Z",
       "last_seen": "2026-11-23T15:39:48.647Z",
-      "days_since_expiry": 9
-    },
-    {
-      "id": "31590550",
-      "headline": "Förvaltare/ställföreträdare till Förvaltarenheten",
-      "employer": "Umeå kommun",
-      "municipality": "Umeå",
-      "region": "Västerbottens län",
-      "category": "Övrigt socialt arbete",
-      "publication_date": "2026-10-13T14:21:58",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31590550",
-      "manager_name": "Charlotte Edman",
-      "manager_role": "enhetschef",
-      "manager_phone": "090-161767",
-      "manager_email": "charlotte.edman@umea.se",
-      "first_seen": "2026-10-13T12:27:00.351Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31608695",
-      "headline": "Förste LSS- och biståndshandläggare",
-      "employer": "Ljungby kommun",
-      "municipality": "Ljungby",
-      "region": "Kronobergs län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-16T15:55:05",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31608695",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-17T08:59:45.691Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31613920",
-      "headline": "Familjebehandlare",
-      "employer": "Smedjebackens kommun",
-      "municipality": "Smedjebacken",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-19T13:03:12",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31613920",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-20T09:47:42.656Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31622473",
-      "headline": "Kvinnojouren Blenda i Växjö söker samordnare till vår ungdomsjour",
-      "employer": "KVINNOJOUREN BLENDA",
-      "municipality": "Växjö",
-      "region": "Kronobergs län",
-      "category": "Kurator",
-      "publication_date": "2026-10-21T11:23:31",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31622473",
-      "manager_name": "Caroline Coucher",
-      "manager_role": "Verksamhetschef ",
-      "manager_phone": null,
-      "manager_email": "rekrytering@kvinnojourenblenda.se",
-      "first_seen": "2026-10-21T09:48:44.182Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31627747",
-      "headline": "Biståndshandläggare SoL",
-      "employer": "Sölvesborgs kommun",
-      "municipality": "Sölvesborg",
-      "region": "Blekinge län",
-      "category": "Biståndsbedömare",
-      "publication_date": "2026-10-21T15:05:06",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31627747",
-      "manager_name": "Frida   Einarsson Sundin",
-      "manager_role": "Enhetschef",
-      "manager_phone": "+46456816968",
-      "manager_email": null,
-      "first_seen": "2026-10-22T09:49:48.442Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31630196",
-      "headline": "Åmåls kommun söker Socialsekreterare barn och familj",
-      "employer": "Åmåls kommun",
-      "municipality": "Åmål",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-22T09:11:12",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31630196",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-22T09:49:48.442Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31630403",
-      "headline": "Familjebehandlare och kurator till Magelungen Södertälje",
-      "employer": "Magelungen Utveckling AB",
-      "municipality": "Södertälje",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-22T09:42:04",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31630403",
-      "manager_name": "Olivia Barsom",
-      "manager_role": "Behandlingschef",
-      "manager_phone": "+46700901717",
-      "manager_email": "olivia.barsom@magelungen.com",
-      "first_seen": "2026-10-22T09:49:48.442Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31636070",
-      "headline": "Socialsekreterare till Familjeenheten",
-      "employer": "Lindesbergs kommun",
-      "municipality": "Lindesberg",
-      "region": "Örebro län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T10:35:07",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31636070",
-      "manager_name": "Klas   Östman",
-      "manager_role": "Enhetschef Familjeenheten",
-      "manager_phone": "+4658181051",
-      "manager_email": "klas.ostman@lindesberg.se",
-      "first_seen": "2026-10-23T09:43:59.860Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31636612",
-      "headline": "Socialsekreterare för våld i nära relation och ekonomiskt bistånd",
-      "employer": "Håbo kommun",
-      "municipality": "Håbo",
-      "region": "Uppsala län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T11:21:04",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31636612",
-      "manager_name": "Gita Hoorfar",
-      "manager_role": null,
-      "manager_phone": "0171-659219",
-      "manager_email": "gita.hoorfar@habo.se",
-      "first_seen": "2026-10-23T09:43:59.860Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31637550",
-      "headline": "Gruppchef till ekonomiskt bistånd",
-      "employer": "Nynäshamns kommun",
-      "municipality": "Nynäshamn",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T13:26:47",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31637550",
-      "manager_name": "Ann-Charlotte Jalakas",
-      "manager_role": "Enhetschef",
-      "manager_phone": "+46852068132",
-      "manager_email": "ann-charlotte.jalakas@nynashamn.se",
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31639047",
-      "headline": "Socialsekreterare barn-och unga",
-      "employer": "Bollnäs kommun",
-      "municipality": "Bollnäs",
-      "region": "Gävleborgs län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T15:28:37",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31639047",
-      "manager_name": "Jennie Lindberg",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0278-25721",
-      "manager_email": "jennie.lindberg@bollnas.se",
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31639651",
-      "headline": "Socionom med erfarenhet av barn och unga – konsultuppdrag",
-      "employer": "Ideal BM AB",
-      "municipality": "Linköping",
-      "region": "Östergötlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T16:26:05",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31639651",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31639696",
-      "headline": "Socionom med erfarenhet av barn och unga – konsultuppdrag",
-      "employer": "Ideal BM AB",
-      "municipality": "Stockholm",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T16:26:55",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31639696",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31639699",
-      "headline": "Socionom med erfarenhet av barn och unga – konsultuppdrag",
-      "employer": "Ideal BM AB",
-      "municipality": "Göteborg",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T16:28:25",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31639699",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31639703",
-      "headline": "Socionom med erfarenhet av barn och unga – konsultuppdrag",
-      "employer": "Ideal BM AB",
-      "municipality": "Gävle",
-      "region": "Gävleborgs län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T16:29:00",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31639703",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31639705",
-      "headline": "Socionom med erfarenhet av barn och unga – konsultuppdrag",
-      "employer": "Ideal BM AB",
-      "municipality": "Ale",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T16:29:50",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31639705",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31639715",
-      "headline": "Socionom med erfarenhet av barn och unga – konsultuppdrag",
-      "employer": "Ideal BM AB",
-      "municipality": "Stockholm",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-23T16:27:55",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31639715",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-24T09:17:15.007Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31640894",
-      "headline": "Familjehemskonsulent med föreståndaransvar till Svea Boende",
-      "employer": "Svea Boende AB",
-      "municipality": "Stockholm",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-24T19:43:15",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31640894",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-25T09:33:53.727Z",
-      "last_seen": "2026-11-11T12:24:57.812Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31642275",
-      "headline": "Kurator",
-      "employer": "REGION JÖNKÖPINGS LÄN",
-      "municipality": "Värnamo",
-      "region": "Jönköpings län",
-      "category": "Kurator",
-      "publication_date": "2026-10-26T08:13:50",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31642275",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-26T10:44:45.673Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31644110",
-      "headline": "1:e socialsekreterare till Socialtjänsten Barn och Unga Utredning",
-      "employer": "Laholms kommun",
-      "municipality": "Laholm",
-      "region": "Hallands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-26T11:43:11",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31644110",
-      "manager_name": "Anna Nilsson Callheim",
-      "manager_role": null,
-      "manager_phone": "070-7242703",
-      "manager_email": "anna.nilsson.callheim@laholm.se",
-      "first_seen": "2026-10-26T10:44:45.673Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31644951",
-      "headline": "Socialsekreterare ekonomiskt bistånd",
-      "employer": "Tierps kommun",
-      "municipality": "Tierp",
-      "region": "Uppsala län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-26T13:30:08",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31644951",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-27T10:11:32.675Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31644995",
-      "headline": "Hälso- och sjukvårdskurator till En väg in, Borlänge",
-      "employer": "REGION DALARNA",
-      "municipality": "Borlänge",
-      "region": "Dalarnas län",
-      "category": "Kurator",
-      "publication_date": "2026-10-26T13:31:57",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31644995",
-      "manager_name": "Katja Glav",
-      "manager_role": "Rekryterande chef",
-      "manager_phone": null,
-      "manager_email": "katja.glav@regiondalarna.se",
-      "first_seen": "2026-10-27T10:11:32.675Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31650699",
-      "headline": "Socionom till Beroendeenheten på Vuxenpsykiatrin",
-      "employer": "REGION JÄMTLAND HÄRJEDALEN",
-      "municipality": "Östersund",
-      "region": "Jämtlands län",
-      "category": "Kurator",
-      "publication_date": "2026-10-27T14:00:10",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31650699",
-      "manager_name": "Emma   Eliasson",
-      "manager_role": "Enhetschef Beroendeenheten",
-      "manager_phone": "+4663155454",
-      "manager_email": "emma.eliasson@regionjh.se",
-      "first_seen": "2026-10-28T10:57:21.033Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31651786",
-      "headline": "Socialsekreterare inom placering till utredningsenheten för barn och unga",
-      "employer": "Tranås kommun",
-      "municipality": "Tranås",
-      "region": "Jönköpings län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-27T15:50:55",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31651786",
-      "manager_name": "Elin Sjöstedt",
-      "manager_role": "Enhetschef",
-      "manager_phone": null,
-      "manager_email": "elin.sjostedt@tranas.se",
-      "first_seen": "2026-10-28T10:57:21.033Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31653664",
-      "headline": "Kurator till Mosstorpskolan",
-      "employer": "Norrköpings kommun",
-      "municipality": "Norrköping",
-      "region": "Östergötlands län",
-      "category": "Kurator",
-      "publication_date": "2026-10-28T09:08:54",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31653664",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-28T10:57:21.033Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31653675",
-      "headline": "Coach till Norrtull västs dagliga verksamhet i Stockholm",
-      "employer": "Nytida AB",
-      "municipality": "Stockholm",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-28T09:10:41",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31653675",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-10-28T10:57:21.033Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31655521",
-      "headline": "Fältsekreterare till Mobila teamet i Åstorps kommun",
-      "employer": "Åstorps kommun",
-      "municipality": "Åstorp",
-      "region": "Skåne län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-28T12:55:22",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31655521",
-      "manager_name": "Petra   Lindström",
-      "manager_role": "Verksamhetschef",
-      "manager_phone": null,
-      "manager_email": "Petra.lindstrom@astorp.se",
-      "first_seen": "2026-10-29T11:17:10.095Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31656793",
-      "headline": "Vi söker en samtalsterapeut/KBT som vill jobba med utveckling",
-      "employer": "REGION ÖSTERGÖTLAND",
-      "municipality": "Norrköping",
-      "region": "Östergötlands län",
-      "category": "Kurator",
-      "publication_date": "2026-10-28T14:59:04",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31656793",
-      "manager_name": "Camilla Babic",
-      "manager_role": "tf verksamhetschef",
-      "manager_phone": "010-1044377",
-      "manager_email": "Camilla.Babic@regionostergotland.se",
-      "first_seen": "2026-10-29T11:17:10.095Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31659646",
-      "headline": "Vikarierande socialsekreterare omsorg, tidigare biståndshandläggare",
-      "employer": "Gagnefs kommun",
-      "municipality": "Gagnef",
-      "region": "Dalarnas län",
-      "category": "Biståndsbedömare",
-      "publication_date": "2026-10-29T09:53:06",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31659646",
-      "manager_name": "Maria Linder",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0241-15129",
-      "manager_email": null,
-      "first_seen": "2026-10-29T11:17:10.095Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31661292",
-      "headline": "Familjehemssekreterare",
-      "employer": "Hässleholms kommun",
-      "municipality": "Hässleholm",
-      "region": "Skåne län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-29T13:34:23",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31661292",
-      "manager_name": "Anna Skogsberg",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0451-266818",
-      "manager_email": "anna.skogsberg@hassleholm.se",
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31661328",
-      "headline": "Barnsekreterare",
-      "employer": "Hässleholms kommun",
-      "municipality": "Hässleholm",
-      "region": "Skåne län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-29T13:36:40",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31661328",
-      "manager_name": "Anna Skogsberg",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0451-266818",
-      "manager_email": "anna.skogsberg@hassleholm.se",
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31661343",
-      "headline": "Placeringssamordnare",
-      "employer": "Hässleholms kommun",
-      "municipality": "Hässleholm",
-      "region": "Skåne län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-29T13:39:47",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31661343",
-      "manager_name": "Anna Skogsberg",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0451-266818",
-      "manager_email": "anna.skogsberg@hassleholm.se",
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31663861",
-      "headline": "1:e socialsekreterare skadligt bruk och beroende",
-      "employer": "Kalmar kommun",
-      "municipality": "Kalmar",
-      "region": "Kalmar län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-30T01:35:10",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31663861",
-      "manager_name": "Heidi   Köhler",
-      "manager_role": "Enhetschef",
-      "manager_phone": "+46103522156",
-      "manager_email": null,
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31664451",
-      "headline": "Socialsekreterare med inriktning vuxna",
-      "employer": "Helsingborgs kommun",
-      "municipality": "Helsingborg",
-      "region": "Skåne län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-30T08:40:18",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31664451",
-      "manager_name": "Sara Österberg",
-      "manager_role": "Enhetschef",
-      "manager_phone": "+4642103132",
-      "manager_email": "Sara.Osterberg2@helsingborg.se",
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31664655",
-      "headline": "Socialsekreterare inom ekonomiskt bistånd",
-      "employer": "Borlänge kommun",
-      "municipality": "Borlänge",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-30T09:05:10",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31664655",
-      "manager_name": "Petra   Sjöberg",
-      "manager_role": "Biträdande enhetschef",
-      "manager_phone": "+4624366154",
-      "manager_email": null,
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31664680",
-      "headline": "Socialsekreterare inom ekonomiskt bistånd, visstid",
-      "employer": "Borlänge kommun",
-      "municipality": "Borlänge",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-30T09:10:07",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31664680",
-      "manager_name": "Linda   Rewell",
-      "manager_role": "Biträdande enhetschef",
-      "manager_phone": "+4624366088",
-      "manager_email": null,
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31665990",
-      "headline": "Socialt ansvarig socionom sökes",
-      "employer": "Hedemora kommun",
-      "municipality": "Hedemora",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-30T11:50:07",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31665990",
-      "manager_name": "Elin   Eriksson Westerblom",
-      "manager_role": "Avdelningschef",
-      "manager_phone": "+4622534000",
-      "manager_email": null,
-      "first_seen": "2026-10-30T11:10:03.636Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31666741",
-      "headline": "Socialsekreterare till mottagningsgruppen barn & unga",
-      "employer": "Kungsbacka kommun",
-      "municipality": "Kungsbacka",
-      "region": "Hallands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-10-30T13:27:06",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31666741",
-      "manager_name": "Ira Svedhage Tufekcic",
-      "manager_role": "enhetschef",
-      "manager_phone": "0300-837443",
-      "manager_email": "ira.svedhage.tufekcic@kungsbacka.se",
-      "first_seen": "2026-10-31T10:43:04.645Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31670512",
-      "headline": "Socialsekreterare till Utredning barn och unga",
-      "employer": "Örebro kommun",
-      "municipality": "Örebro",
-      "region": "Örebro län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-02T07:57:25",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31670512",
-      "manager_name": "Sara Samuelsson",
-      "manager_role": "Enhetschef",
-      "manager_phone": "+4619215578",
-      "manager_email": null,
-      "first_seen": "2026-11-02T13:04:34.402Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31671888",
-      "headline": "Familjebehandlare",
-      "employer": "Statens Institutionsstyrelse",
-      "municipality": "Vänersborg",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-02T10:34:34",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31671888",
-      "manager_name": "Sara Algebäck",
-      "manager_role": "Kvalitetschef",
-      "manager_phone": "+46104532702",
-      "manager_email": "sara.algeback@stat-inst.se",
-      "first_seen": "2026-11-02T13:04:34.402Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31672337",
-      "headline": "Socialsekreterare till utredning och uppföljning, Barn och unga",
-      "employer": "Hässleholms kommun",
-      "municipality": "Hässleholm",
-      "region": "Skåne län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-02T11:19:10",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31672337",
-      "manager_name": "Tina Natour",
-      "manager_role": null,
-      "manager_phone": "0738-224672",
-      "manager_email": "tina.natour@hassleholm.se",
-      "first_seen": "2026-11-02T13:04:34.402Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31674110",
-      "headline": "Samordnare till Humana Familjestödsgruppen, stödboende",
-      "employer": "Humana AB",
-      "municipality": "Stockholm",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-02T14:36:34",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31674110",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-03T12:36:07.428Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31675182",
-      "headline": "Socialsekreterare till barn och unga",
-      "employer": "Falu kommun",
-      "municipality": "Falun",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-02T16:15:05",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31675182",
-      "manager_name": "Otto   Ström",
-      "manager_role": "Biträdande enhetschef",
-      "manager_phone": "+462383638",
-      "manager_email": "otto.strom@falun.se",
-      "first_seen": "2026-11-03T12:36:07.428Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31676376",
-      "headline": "Familjebehandlare till Familjeresurs i Centrum",
-      "employer": "GÖTEBORGS KOMMUN",
-      "municipality": "Göteborg",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-03T08:06:51",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31676376",
-      "manager_name": "Wenche Rehnberg",
-      "manager_role": "Enhetschef",
-      "manager_phone": "031-3656054",
-      "manager_email": "wenche.rehnberg@socialcentrum.goteborg.se",
-      "first_seen": "2026-11-03T12:36:07.428Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31682737",
-      "headline": "Socialsekreterare till utredningsenheten barn och familj, enhet 1 och 2",
-      "employer": "Eskilstuna kommun",
-      "municipality": "Eskilstuna",
-      "region": "Södermanlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-04T09:35:13",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31682737",
-      "manager_name": "Karin   Andersson",
-      "manager_role": "Enhetschef",
-      "manager_phone": null,
-      "manager_email": "karin.andersson10@eskilstuna.se",
-      "first_seen": "2026-11-04T12:46:10.193Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31682866",
-      "headline": "Biståndshandläggare SoL",
-      "employer": "Svedala kommun",
-      "municipality": "Svedala",
-      "region": "Skåne län",
-      "category": "Biståndsbedömare",
-      "publication_date": "2026-11-04T09:49:03",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31682866",
-      "manager_name": "Joakim Thuresson",
-      "manager_role": "Myndighetschef",
-      "manager_phone": "+46406268175",
-      "manager_email": "joakim.thuresson@svedala.se",
-      "first_seen": "2026-11-04T12:46:10.193Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31683205",
-      "headline": "Föräldrastödjare - Sollentuna kommun",
-      "employer": "Sollentuna kommun",
-      "municipality": "Sollentuna",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-04T10:30:13",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31683205",
-      "manager_name": "Therese Holmkvist",
-      "manager_role": "Enhetschef",
-      "manager_phone": null,
-      "manager_email": "therese.holmkvist@sollentuna.se",
-      "first_seen": "2026-11-04T12:46:10.193Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31683570",
-      "headline": "Socialsekreterare Vuxenenheten",
-      "employer": "Norrtälje kommun",
-      "municipality": "Norrtälje",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-04T11:05:10",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31683570",
-      "manager_name": "Sara   Karlsson",
-      "manager_role": "Enhetschef",
-      "manager_phone": null,
-      "manager_email": "sara.karlsson2@norrtalje.se",
-      "first_seen": "2026-11-04T12:46:10.193Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31685338",
-      "headline": "Erfaren socialsekreterare som vill göra skillnad för barn och unga",
-      "employer": "Vårgårda kommun",
-      "municipality": "Vårgårda",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-04T14:35:07",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31685338",
-      "manager_name": "Helene   Nordbö",
-      "manager_role": "Enhetschef",
-      "manager_phone": null,
-      "manager_email": "Helene.nordbo@vargarda.se",
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31686159",
-      "headline": "Socialsekreterare till Barn och unga 7, Socialförvaltningen Nordost",
-      "employer": "GÖTEBORGS KOMMUN",
-      "municipality": "Göteborg",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-04T16:11:17",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31686159",
-      "manager_name": "Linnéa Kihlgren",
-      "manager_role": null,
-      "manager_phone": "031-3654561",
-      "manager_email": "linnea.kihlgren@socialnordost.goteborg.se",
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31687671",
-      "headline": "Socionom till konsultuppdrag",
-      "employer": "Promediqa Group Sweden AB",
-      "municipality": "Borlänge",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T08:54:40",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31687671",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31688165",
-      "headline": "Teamledare till familjehemsenheten",
-      "employer": "Eskilstuna kommun",
-      "municipality": "Eskilstuna",
-      "region": "Södermanlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T09:35:06",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31688165",
-      "manager_name": "Johanna   Eriksson",
-      "manager_role": "Rekryteringskonsult",
-      "manager_phone": "+46167101058",
-      "manager_email": "johanna.eriksson14@eskilstuna.se",
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31688383",
-      "headline": "Seniorhandläggare till barn och unga i Centrum",
-      "employer": "GÖTEBORGS KOMMUN",
-      "municipality": "Göteborg",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T10:00:12",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31688383",
-      "manager_name": "Katrin Kjellberg",
-      "manager_role": "Enhetschef",
-      "manager_phone": "031-3656675",
-      "manager_email": "katrin.kjellberg@socialcentrum.goteborg.se",
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31688952",
-      "headline": "Föräldraskapsstödjare till Stöd och behandlingsenheten, Sundbybergs stad",
-      "employer": "Sundbybergs kommun",
-      "municipality": "Sundbyberg",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T11:00:09",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31688952",
-      "manager_name": "Timothy Prawirodarmo",
-      "manager_role": "Enhetschef",
-      "manager_phone": "+46700875580",
-      "manager_email": "timothy.prawirodarmo@sundbyberg.se",
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31689961",
-      "headline": "Socialsekreterare till Barn- och familjeenheten",
-      "employer": "Götene kommun",
-      "municipality": "Götene",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T13:17:03",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31689961",
-      "manager_name": "Kristina Järman",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0511386299",
-      "manager_email": null,
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31689963",
-      "headline": "Familjebehandlare",
-      "employer": "Götene kommun",
-      "municipality": "Götene",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T13:18:07",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31689963",
-      "manager_name": "Kristina Järman",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0511386299",
-      "manager_email": null,
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31689969",
-      "headline": "1:e socialsekreterare till Vuxengruppen, Individ- och  familjeenheten",
-      "employer": "Götene kommun",
-      "municipality": "Götene",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T13:19:22",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31689969",
-      "manager_name": "Kristina Järman",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0511386299",
-      "manager_email": null,
-      "first_seen": "2026-11-05T12:55:03.031Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31691507",
-      "headline": "Vikarierande Socialsekreterare äldreomsorg till Danderyds kommun",
-      "employer": "Danderyds kommun",
-      "municipality": "Danderyd",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T15:00:13",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31691507",
-      "manager_name": "Helen   Ädehl",
-      "manager_role": "Gruppchef",
-      "manager_phone": "+46856891409",
-      "manager_email": "helen.adehl@danderyd.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31692345",
-      "headline": "Socialsekreterare till Försörjningsstödsenheten i Partille kommun",
-      "employer": "Partille kommun",
-      "municipality": "Partille",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-05T16:18:43",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31692345",
-      "manager_name": "Selab Kalandar Sha",
-      "manager_role": "Enhetschef",
-      "manager_phone": "031-7921802",
-      "manager_email": "selab.kalandar.sha@partille.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31693511",
-      "headline": "Socialsekreterare försörjningsstöd",
-      "employer": "Vänersborgs kommun",
-      "municipality": "Vänersborg",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T00:00:18",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31693511",
-      "manager_name": "Martin Lindquist",
-      "manager_role": "Enhetschef",
-      "manager_phone": "0521-721448",
-      "manager_email": "martin.lindquist@vanersborg.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31693977",
-      "headline": "1:e socialsekreterare till Barn & Familj",
-      "employer": "Karlshamns kommun",
-      "municipality": "Karlshamn",
-      "region": "Blekinge län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T08:05:06",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31693977",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31693992",
-      "headline": "Gruppledare IFO - Barn & Unga ",
-      "employer": "Vansbro kommun",
-      "municipality": "Vansbro",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T08:10:06",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31693992",
-      "manager_name": "Jukka   Kaski",
-      "manager_role": "Tf Enhetschef IFO BoU",
-      "manager_phone": "+4628175042",
-      "manager_email": "jukka.kaski@vansbro.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31694202",
-      "headline": "Socialsekreterare till Barn och familj",
-      "employer": "Karlshamns kommun",
-      "municipality": "Karlshamn",
-      "region": "Blekinge län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T08:34:56",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31694202",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31694238",
-      "headline": "Gruppledare för barn- och familjegruppen",
-      "employer": "Smedjebackens kommun",
-      "municipality": "Smedjebacken",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T08:38:57",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31694238",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31694543",
-      "headline": "Biståndsbedömare till socialpsykiatri, avdelning vuxen",
-      "employer": "Linköpings kommun",
-      "municipality": "Linköping",
-      "region": "Östergötlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T09:15:57",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31694543",
-      "manager_name": "Jenny Nybacka",
-      "manager_role": "Enhetschef",
-      "manager_phone": "+4613207386",
-      "manager_email": "jenny.nybacka@linkoping.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31694778",
-      "headline": "Ungdomsbehandlare till Nytida Öppenvård Karlstad",
-      "employer": "Nytida AB",
-      "municipality": "Karlstad",
-      "region": "Värmlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T09:41:26",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31694778",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31695634",
-      "headline": "Handläggare LSS/SoL till Myndighet funktionsstöd",
-      "employer": "Jönköpings kommun",
-      "municipality": "Jönköping",
-      "region": "Jönköpings län",
-      "category": "Biståndsbedömare",
-      "publication_date": "2026-11-06T11:10:33",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31695634",
-      "manager_name": "Katarina Dalslätt",
-      "manager_role": "Enhetschef",
-      "manager_phone": "036-102530",
-      "manager_email": "katarina.dalslatt@jonkoping.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31696591",
-      "headline": "Socialsekreterare till Förstärkningsteamet BoU, Socialförvaltningen",
-      "employer": "Stockholms kommun",
-      "municipality": "Stockholm",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T13:09:53",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31696591",
-      "manager_name": "Lise-Lott Tronders",
-      "manager_role": "Rekryterande chef",
-      "manager_phone": null,
-      "manager_email": "lise-lott.tronders@stockholm.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31696717",
-      "headline": "Socionom med fokus på yngre barn sökes till förebyggandeteamet",
-      "employer": "Kungsbacka kommun",
-      "municipality": "Kungsbacka",
-      "region": "Hallands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T13:20:23",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31696717",
-      "manager_name": "Ira Svedhage Tufekcic",
-      "manager_role": "enhetschef",
-      "manager_phone": "0300-837443",
-      "manager_email": "ira.svedhage.tufekcic@kungsbacka.se",
-      "first_seen": "2026-11-06T12:42:45.733Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31697298",
-      "headline": "Skolkurator till skolsocialt team",
-      "employer": "Mönsterås kommun",
-      "municipality": "Mönsterås",
-      "region": "Kalmar län",
-      "category": "Kurator",
-      "publication_date": "2026-11-06T14:10:22",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31697298",
-      "manager_name": "Helena   Svensson",
-      "manager_role": "Biträdande förvaltningschef",
-      "manager_phone": "+46103537193",
-      "manager_email": "helena.svensson@monsteras.se",
-      "first_seen": "2026-11-07T11:29:53.729Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31698045",
-      "headline": "Socialsekreterare till Förstärkningsteamet Ekonomiskt bistånd",
-      "employer": "Stockholms kommun",
-      "municipality": "Stockholm",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-06T15:03:17",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31698045",
-      "manager_name": "Lise-Lott Tronders",
-      "manager_role": "Rekryterande chef",
-      "manager_phone": null,
-      "manager_email": "lise-lott.tronders@stockholm.se",
-      "first_seen": "2026-11-07T11:29:53.729Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31703008",
-      "headline": "Barnsekreterare",
-      "employer": "Ale kommun",
-      "municipality": "Ale",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-09T10:29:46",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31703008",
-      "manager_name": "Maria Guzman",
-      "manager_role": null,
-      "manager_phone": "0303-703349",
-      "manager_email": "maria.guzman@ale.se",
-      "first_seen": "2026-11-09T13:36:15.136Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31703832",
-      "headline": "Socialsekreterare till Utredningsenheten, vikariat",
-      "employer": "Katrineholms kommun",
-      "municipality": "Katrineholm",
-      "region": "Södermanlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-09T11:40:17",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31703832",
-      "manager_name": "Johanna   Säfström",
-      "manager_role": "Verksamhetschef",
-      "manager_phone": "+4615057790",
-      "manager_email": "johanna.safstrom@katrineholm.se",
-      "first_seen": "2026-11-09T13:36:15.136Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31705566",
-      "headline": "Socialsekreterare mottagning vuxen och våldsteam",
-      "employer": "Ludvika kommun",
-      "municipality": "Ludvika",
-      "region": "Dalarnas län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-09T14:49:58",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31705566",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-10T13:13:43.320Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31732449",
-      "headline": "Placeringskoordinator till Placeringsenheten, Upplands Väsby kommun",
-      "employer": "Upplands Väsby kommun",
-      "municipality": "Upplands Väsby",
-      "region": "Stockholms län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-16T00:00:26",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31732449",
-      "manager_name": "Karin Westerberg-Engvall",
-      "manager_role": null,
-      "manager_phone": "0859097790",
-      "manager_email": "karin.westerberg-engvall@upplandsvasby.se",
-      "first_seen": "2026-11-16T13:20:35.390Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31735972",
-      "headline": "Gruppledare avd. nära socialtjänst, inriktning barn och familj",
-      "employer": "Linköpings kommun",
-      "municipality": "Linköping",
-      "region": "Östergötlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-16T13:22:18",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31735972",
-      "manager_name": "Hanna Leinhard",
-      "manager_role": "Verksamhetschef",
-      "manager_phone": "+4613263511",
-      "manager_email": "hanna.leinhard@linkoping.se",
-      "first_seen": "2026-11-16T13:20:35.390Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31742496",
-      "headline": "Socialsekreterare Barn och Unga – Västra Götalands län",
-      "employer": "Bemannia AB (publ.)",
-      "municipality": "Härryda",
-      "region": "Västra Götalands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-11-17T14:17:57",
-      "application_deadline": "2026-11-22T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31742496",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-17T14:05:35.672Z",
-      "last_seen": "2026-11-22T13:03:14.488Z",
       "days_since_expiry": 10
     }
   ]
