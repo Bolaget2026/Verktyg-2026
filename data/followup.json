@@ -1,6 +1,528 @@
 {
-  "generated_at": "2026-12-30T12:32:01.302Z",
+  "generated_at": "2026-12-31T12:51:58.666Z",
   "ads": [
+    {
+      "id": "31721832",
+      "headline": "Kurator till Barn- och Ungdomspsykiatrin Öppenvård i Örebro",
+      "employer": "REGION ÖREBRO LÄN",
+      "municipality": "Örebro",
+      "region": "Örebro län",
+      "category": "Kurator",
+      "publication_date": "2026-11-12T13:19:12",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31721832",
+      "manager_name": "Tina Karlsson",
+      "manager_role": "Enhetschef",
+      "manager_phone": "019-6025808",
+      "manager_email": "tina.karlsson@regionorebrolan.se",
+      "first_seen": "2026-11-12T13:31:10.653Z",
+      "last_seen": "2026-12-04T05:42:45.080Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31729537",
+      "headline": "Projektledare till Arbetsmarknadsgruppen",
+      "employer": "Filipstads kommun",
+      "municipality": "Filipstad",
+      "region": "Värmlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-13T16:03:18",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31729537",
+      "manager_name": "Mazlum Dogan",
+      "manager_role": null,
+      "manager_phone": "0590-608854",
+      "manager_email": "mazlum.dogan@filipstad.se",
+      "first_seen": "2026-11-14T11:55:26.232Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31780701",
+      "headline": "Socialsekreterare/ LSS handläggare",
+      "employer": "Götene kommun",
+      "municipality": "Götene",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-26T10:14:04",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31780701",
+      "manager_name": "Anna-Lena Baumgartner",
+      "manager_role": null,
+      "manager_phone": "0511-386869",
+      "manager_email": null,
+      "first_seen": "2026-11-26T14:42:31.068Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31781397",
+      "headline": "Vi söker Kurator till Montessori Mondial Malmö",
+      "employer": "AcadeMedia Support AB",
+      "municipality": "Malmö",
+      "region": "Skåne län",
+      "category": "Kurator",
+      "publication_date": "2026-11-26T11:27:36",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31781397",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-26T14:42:31.068Z",
+      "last_seen": "2026-12-16T15:47:11.902Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31787426",
+      "headline": "Viraliv söker erfaren socinom  inom barn och familj",
+      "employer": "Viraliv AB",
+      "municipality": "Södertälje",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-11-27T13:46:35",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31787426",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-11-27T14:40:37.357Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31798655",
+      "headline": "Socialsekreterare till Barn och Unga placering",
+      "employer": "Laholms kommun",
+      "municipality": "Laholm",
+      "region": "Hallands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-01T09:59:36",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31798655",
+      "manager_name": "Anna Nilsson Callheim",
+      "manager_role": null,
+      "manager_phone": "070-7242703",
+      "manager_email": "anna.nilsson.callheim@laholm.se",
+      "first_seen": "2026-12-01T23:26:31.976Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31799145",
+      "headline": "Utvecklingsledare till IFO",
+      "employer": "Norsjö kommun",
+      "municipality": "Norsjö",
+      "region": "Västerbottens län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-01T10:51:03",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31799145",
+      "manager_name": "Jens Lidberg",
+      "manager_role": "IFO-chef",
+      "manager_phone": "0918-14000",
+      "manager_email": null,
+      "first_seen": "2026-12-01T23:26:31.976Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31801212",
+      "headline": "Socialsekreterare",
+      "employer": "ÖRNSKÖLDSVIKS KOMMUN",
+      "municipality": "Örnsköldsvik",
+      "region": "Västernorrlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-01T14:13:04",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31801212",
+      "manager_name": "Jenny Myrberg",
+      "manager_role": "Enhetschef",
+      "manager_phone": "0660-88000",
+      "manager_email": "jenny.myrberg@ornskoldsvik.se",
+      "first_seen": "2026-12-01T23:26:31.976Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31811950",
+      "headline": "Behandlare till Humanas Öppenvårdsenhet i Linköping",
+      "employer": "Humana AB",
+      "municipality": "Linköping",
+      "region": "Östergötlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-03T15:53:27",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31811950",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-04T05:42:45.080Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31815534",
+      "headline": "Socialsekreterare Våld i nära relation / Hedersrelaterat Våld",
+      "employer": "GÖTEBORGS KOMMUN",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-04T13:01:49",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31815534",
+      "manager_name": "Johanna Blomberg",
+      "manager_role": "Enhetschef",
+      "manager_phone": "031-3666625",
+      "manager_email": "johanna.blomberg@socialhisingen.goteborg.se",
+      "first_seen": "2026-12-05T13:59:20.452Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31816806",
+      "headline": "Kurator till beroendeteamet på Psykiatrimottagningen",
+      "employer": "VÄSTRA GÖTALANDSREGIONEN",
+      "municipality": "Lidköping",
+      "region": "Västra Götalands län",
+      "category": "Kurator",
+      "publication_date": "2026-12-04T15:03:24",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31816806",
+      "manager_name": "Lena Lindahl",
+      "manager_role": null,
+      "manager_phone": "0510-484435",
+      "manager_email": "lena.maria.lindahl@vgregion.se",
+      "first_seen": "2026-12-05T13:59:20.452Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31817936",
+      "headline": "Socialsekreterare/handläggare ekonomiskt bistånd",
+      "employer": "FALKÖPINGS KOMMUN",
+      "municipality": "Falköping",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-04T17:16:11",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31817936",
+      "manager_name": "Sofia Berg",
+      "manager_role": null,
+      "manager_phone": "0515-885603",
+      "manager_email": null,
+      "first_seen": "2026-12-05T13:59:20.452Z",
+      "last_seen": "2026-12-07T16:38:56.844Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31820910",
+      "headline": "Skolkurator till Centrala Elevhälsan i Halmstads kommun",
+      "employer": "Halmstads kommun",
+      "municipality": "Halmstad",
+      "region": "Hallands län",
+      "category": "Kurator",
+      "publication_date": "2026-12-07T10:19:56",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31820910",
+      "manager_name": "Karolina McPherson Enhetschef",
+      "manager_role": null,
+      "manager_phone": "070-4543078",
+      "manager_email": null,
+      "first_seen": "2026-12-07T16:38:56.844Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31822292",
+      "headline": "Integrationshandläggare med projektledaransvar till Danderyds kommun, vik",
+      "employer": "Danderyds kommun",
+      "municipality": "Danderyd",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-07T13:20:23",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31822292",
+      "manager_name": "Anna   Gezelius",
+      "manager_role": "Gruppchef",
+      "manager_phone": null,
+      "manager_email": "anna.gezelius@danderyd.se",
+      "first_seen": "2026-12-07T16:38:56.844Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31825580",
+      "headline": "LSS-handläggare till Myndighet Vuxen LSS och SoL",
+      "employer": "Norrköpings kommun",
+      "municipality": "Norrköping",
+      "region": "Östergötlands län",
+      "category": "Biståndsbedömare",
+      "publication_date": "2026-12-08T08:25:08",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31825580",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-08T16:12:03.727Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31826348",
+      "headline": "Socialsekreterare/handläggare ekonomiskt bistånd",
+      "employer": "FALKÖPINGS KOMMUN",
+      "municipality": "Falköping",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-08T09:56:05",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31826348",
+      "manager_name": "Sofia Berg",
+      "manager_role": null,
+      "manager_phone": "0515-885603",
+      "manager_email": null,
+      "first_seen": "2026-12-08T16:12:03.727Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31829182",
+      "headline": "Studentmedarbetare till Familjerummet",
+      "employer": "Sollentuna kommun",
+      "municipality": "Sollentuna",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-08T15:37:48",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31829182",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-08T16:12:03.727Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31829894",
+      "headline": "1:e socialsekreterare till Mottagningsenheten Vuxen",
+      "employer": "GÖTEBORGS KOMMUN",
+      "municipality": "Göteborg",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-08T18:26:27",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31829894",
+      "manager_name": "Maria Kihlman",
+      "manager_role": "Enhetschef",
+      "manager_phone": "031-3667974",
+      "manager_email": "maria.kihlman@socialhisingen.goteborg.se",
+      "first_seen": "2026-12-09T18:40:58.752Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31831534",
+      "headline": "Hälso- och sjukvårdskurator, UPH. Närhälsan Oden vårdcentral",
+      "employer": "VÄSTRA GÖTALANDSREGIONEN",
+      "municipality": "Falköping",
+      "region": "Västra Götalands län",
+      "category": "Kurator",
+      "publication_date": "2026-12-09T10:39:29",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31831534",
+      "manager_name": "Caroline Hultgårdh",
+      "manager_role": "Enhetschef",
+      "manager_phone": "076-5281662",
+      "manager_email": null,
+      "first_seen": "2026-12-09T18:40:58.752Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31835011",
+      "headline": "Teamledare till verksamhetsområde arbete och försörjning ",
+      "employer": "Köpings kommun",
+      "municipality": "Köping",
+      "region": "Västmanlands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-10T08:45:17",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31835011",
+      "manager_name": "Leo   Becker",
+      "manager_role": null,
+      "manager_phone": "+4622125305",
+      "manager_email": "leo.becker@koping.se",
+      "first_seen": "2026-12-10T20:33:40.885Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31840057",
+      "headline": "Vikariat socialsekreterare med inriktning skadligt bruk och beroende",
+      "employer": "Nacka kommun",
+      "municipality": "Nacka",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-11T09:00:22",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31840057",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-11T21:42:04.346Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31840261",
+      "headline": "Kurator/psykoterapeut",
+      "employer": "Capio Sverige AB",
+      "municipality": "Ystad",
+      "region": "Skåne län",
+      "category": "Kurator",
+      "publication_date": "2026-12-11T09:16:41",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31840261",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-11T21:42:04.346Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31840533",
+      "headline": "Socialsekreterare inom barn och familj",
+      "employer": "Mörbylånga kommun",
+      "municipality": "Mörbylånga",
+      "region": "Kalmar län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-11T09:50:24",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31840533",
+      "manager_name": "Inna   Rosen",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+46103547081",
+      "manager_email": "inna.rosen50@morbylanga.se",
+      "first_seen": "2026-12-11T21:42:04.346Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31843517",
+      "headline": "Vi söker socialsekreterare till enheten Barn och familj",
+      "employer": "Höörs kommun",
+      "municipality": "Höör",
+      "region": "Skåne län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-11T15:15:14",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31843517",
+      "manager_name": "Ann-Louise   Castman",
+      "manager_role": "Enhetschef",
+      "manager_phone": "+4641328114",
+      "manager_email": null,
+      "first_seen": "2026-12-11T21:42:04.346Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31845220",
+      "headline": "Vikarierande socialarbetare till Mottag Vuxen",
+      "employer": "Botkyrka kommun",
+      "municipality": "Botkyrka",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-12T13:16:12",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31845220",
+      "manager_name": "Katherine Coteanu",
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": "katherine.coteanu@botkyrka.se",
+      "first_seen": "2026-12-12T20:23:34.228Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31849973",
+      "headline": "Gruppledare inom LSS",
+      "employer": "G&A Advice Consulting AB",
+      "municipality": "Lidköping",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-14T15:02:05",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31849973",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-14T21:57:28.996Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31853657",
+      "headline": "Socialsekreterare till Mottagning och utredning, arbete och försörjning",
+      "employer": "Södertälje kommun",
+      "municipality": "Södertälje",
+      "region": "Stockholms län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-15T11:14:19",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31853657",
+      "manager_name": "Shamiram Gevriye",
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": "shamiram.gevriye@sodertalje.se",
+      "first_seen": "2026-12-16T00:54:58.172Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31871980",
+      "headline": "Socionomkonsult till Västsverige",
+      "employer": "Otimator AB",
+      "municipality": "Bollebygd",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-18T11:57:15",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31871980",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-19T10:27:11.863Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
+    {
+      "id": "31873338",
+      "headline": "Socionomkonsult inom familjehemsvård – Västra Götalands län",
+      "employer": "Bemannia AB (publ.)",
+      "municipality": "Borås",
+      "region": "Västra Götalands län",
+      "category": "Socialsekreterare",
+      "publication_date": "2026-12-18T14:02:01",
+      "application_deadline": "2026-12-27T23:59:59",
+      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31873338",
+      "manager_name": null,
+      "manager_role": null,
+      "manager_phone": null,
+      "manager_email": null,
+      "first_seen": "2026-12-19T10:27:11.863Z",
+      "last_seen": "2026-12-27T11:35:22.180Z",
+      "days_since_expiry": 3
+    },
     {
       "id": "31226039",
       "headline": "Kundansvarig inom personlig assistans Örebro",
@@ -17,7 +539,7 @@
       "manager_email": null,
       "first_seen": "2026-09-02T11:41:08.902Z",
       "last_seen": "2026-10-12T12:44:48.823Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31780038",
@@ -35,7 +557,7 @@
       "manager_email": null,
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-26T11:25:37.161Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31780103",
@@ -53,7 +575,7 @@
       "manager_email": null,
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-26T11:25:37.161Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31782804",
@@ -71,7 +593,7 @@
       "manager_email": null,
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-26T11:25:37.161Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31782840",
@@ -89,7 +611,7 @@
       "manager_email": null,
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-26T11:25:37.161Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31784034",
@@ -107,7 +629,7 @@
       "manager_email": null,
       "first_seen": "2026-11-27T14:40:37.357Z",
       "last_seen": "2026-12-26T11:25:37.161Z",
-      "days_since_expiry": 3
+      "days_since_expiry": 4
     },
     {
       "id": "31777266",
@@ -125,7 +647,7 @@
       "manager_email": null,
       "first_seen": "2026-11-25T15:16:47.129Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31777433",
@@ -143,7 +665,7 @@
       "manager_email": null,
       "first_seen": "2026-11-25T15:16:47.129Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31779235",
@@ -161,7 +683,7 @@
       "manager_email": null,
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31815780",
@@ -179,7 +701,7 @@
       "manager_email": null,
       "first_seen": "2026-12-05T13:59:20.452Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31841131",
@@ -197,7 +719,7 @@
       "manager_email": "johanna.funke@grundskola.goteborg.se",
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31842992",
@@ -215,7 +737,7 @@
       "manager_email": null,
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31843202",
@@ -233,7 +755,7 @@
       "manager_email": "nergis.golian@ulricehamn.se",
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31843302",
@@ -251,7 +773,7 @@
       "manager_email": null,
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31843534",
@@ -269,7 +791,7 @@
       "manager_email": "sofi.bygde@stockholm.se",
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31844451",
@@ -287,7 +809,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-16T00:54:58.172Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31844453",
@@ -305,7 +827,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31844455",
@@ -323,7 +845,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-25T11:55:32.875Z",
-      "days_since_expiry": 4
+      "days_since_expiry": 5
     },
     {
       "id": "31838418",
@@ -341,7 +863,7 @@
       "manager_email": "christer.vargfjall@socialnordost.goteborg.se",
       "first_seen": "2026-12-10T20:33:40.885Z",
       "last_seen": "2026-12-24T12:06:24.434Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31842963",
@@ -359,7 +881,7 @@
       "manager_email": "Sylvia.Andersson@falkenberg.se",
       "first_seen": "2026-12-11T21:42:04.346Z",
       "last_seen": "2026-12-24T12:06:24.434Z",
-      "days_since_expiry": 5
+      "days_since_expiry": 6
     },
     {
       "id": "31765152",
@@ -377,7 +899,7 @@
       "manager_email": null,
       "first_seen": "2026-11-23T15:39:48.647Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31782193",
@@ -395,7 +917,7 @@
       "manager_email": "klas.ostman@lindesberg.se",
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31802703",
@@ -413,7 +935,7 @@
       "manager_email": null,
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31806842",
@@ -431,7 +953,7 @@
       "manager_email": "anna.falk@katrineholm.se",
       "first_seen": "2026-12-03T04:34:44.348Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31808658",
@@ -449,7 +971,7 @@
       "manager_email": null,
       "first_seen": "2026-12-04T05:42:45.080Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31811126",
@@ -467,7 +989,7 @@
       "manager_email": "marie.wallin@karlskrona.se",
       "first_seen": "2026-12-04T05:42:45.080Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31820446",
@@ -485,7 +1007,7 @@
       "manager_email": null,
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31828308",
@@ -503,7 +1025,7 @@
       "manager_email": "tania.sjostedt@regionstockholm.se",
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31830360",
@@ -521,7 +1043,7 @@
       "manager_email": "nils.vasara-hammare@kiruna.se",
       "first_seen": "2026-12-09T18:40:58.752Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31830423",
@@ -539,7 +1061,7 @@
       "manager_email": "emma.trygg@kungalv.se",
       "first_seen": "2026-12-09T18:40:58.752Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31830447",
@@ -557,7 +1079,7 @@
       "manager_email": "emma.trygg@kungalv.se",
       "first_seen": "2026-12-09T18:40:58.752Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31830816",
@@ -575,7 +1097,7 @@
       "manager_email": null,
       "first_seen": "2026-12-09T18:40:58.752Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31832851",
@@ -593,7 +1115,7 @@
       "manager_email": "katharina.kjellin@huddinge.se",
       "first_seen": "2026-12-09T18:40:58.752Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31833868",
@@ -611,7 +1133,7 @@
       "manager_email": "robert.silva@socialhisingen.goteborg.se",
       "first_seen": "2026-12-09T18:40:58.752Z",
       "last_seen": "2026-12-23T11:58:47.680Z",
-      "days_since_expiry": 6
+      "days_since_expiry": 7
     },
     {
       "id": "31728137",
@@ -629,7 +1151,7 @@
       "manager_email": null,
       "first_seen": "2026-11-14T11:55:26.232Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31768498",
@@ -647,7 +1169,7 @@
       "manager_email": null,
       "first_seen": "2026-11-23T15:39:48.647Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31799120",
@@ -665,7 +1187,7 @@
       "manager_email": null,
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31801407",
@@ -683,7 +1205,7 @@
       "manager_email": "jessika.klein-exner@regionstockholm.se",
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31817296",
@@ -701,7 +1223,7 @@
       "manager_email": "kajsa.cederblad@regionstockholm.se",
       "first_seen": "2026-12-05T13:59:20.452Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31825269",
@@ -719,7 +1241,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31825962",
@@ -737,7 +1259,7 @@
       "manager_email": "amela.ciric@socialhisingen.goteborg.se",
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31826854",
@@ -755,7 +1277,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31827792",
@@ -773,7 +1295,7 @@
       "manager_email": "lena.erixon-salomonsson@regionstockholm.se",
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31829484",
@@ -791,7 +1313,7 @@
       "manager_email": "helen.olausson@socialhisingen.goteborg.se",
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31835614",
@@ -809,7 +1331,7 @@
       "manager_email": "stephani.chamoun@huddinge.se",
       "first_seen": "2026-12-10T20:33:40.885Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31856477",
@@ -827,7 +1349,7 @@
       "manager_email": null,
       "first_seen": "2026-12-16T00:54:58.172Z",
       "last_seen": "2026-12-22T12:24:03.989Z",
-      "days_since_expiry": 7
+      "days_since_expiry": 8
     },
     {
       "id": "31767490",
@@ -845,7 +1367,7 @@
       "manager_email": "info@lakarakuten.se",
       "first_seen": "2026-11-23T15:39:48.647Z",
       "last_seen": "2026-12-13T19:42:16.934Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31768697",
@@ -863,7 +1385,7 @@
       "manager_email": null,
       "first_seen": "2026-11-24T15:29:55.087Z",
       "last_seen": "2026-12-18T10:55:52.333Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31789188",
@@ -881,7 +1403,7 @@
       "manager_email": null,
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31789190",
@@ -899,7 +1421,7 @@
       "manager_email": null,
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31792626",
@@ -917,7 +1439,7 @@
       "manager_email": null,
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31799153",
@@ -935,7 +1457,7 @@
       "manager_email": null,
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31800158",
@@ -953,7 +1475,7 @@
       "manager_email": "ewa.andersson@askersund.se",
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31813588",
@@ -971,7 +1493,7 @@
       "manager_email": "amanda.perborn@staffanstorp.se",
       "first_seen": "2026-12-05T13:59:20.452Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31822761",
@@ -989,7 +1511,7 @@
       "manager_email": "malin.rangstedt@sollentuna.se",
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31823653",
@@ -1007,7 +1529,7 @@
       "manager_email": null,
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31824455",
@@ -1025,7 +1547,7 @@
       "manager_email": "ozlem.schiroyi@stockholm.se",
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31824497",
@@ -1043,7 +1565,7 @@
       "manager_email": null,
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31824920",
@@ -1061,7 +1583,7 @@
       "manager_email": "damir.sabani@socionomera.se",
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31848342",
@@ -1079,7 +1601,7 @@
       "manager_email": null,
       "first_seen": "2026-12-14T21:57:28.996Z",
       "last_seen": "2026-12-21T12:34:12.490Z",
-      "days_since_expiry": 8
+      "days_since_expiry": 9
     },
     {
       "id": "31733869",
@@ -1097,7 +1619,7 @@
       "manager_email": "jacqueline.uddgren@ulricehamn.se",
       "first_seen": "2026-11-16T13:20:35.390Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31747067",
@@ -1115,7 +1637,7 @@
       "manager_email": "hilda.hassler@norrbotten.se",
       "first_seen": "2026-11-18T13:39:20.908Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31748161",
@@ -1133,7 +1655,7 @@
       "manager_email": "malin.johansson.boras@engelska.se",
       "first_seen": "2026-11-18T13:39:20.908Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31751286",
@@ -1151,7 +1673,7 @@
       "manager_email": null,
       "first_seen": "2026-11-19T14:06:08.139Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31754913",
@@ -1169,7 +1691,7 @@
       "manager_email": null,
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31755324",
@@ -1187,7 +1709,7 @@
       "manager_email": "ann-sophie.armerin@orkelljunga.se",
       "first_seen": "2026-11-20T13:48:44.144Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31760445",
@@ -1205,7 +1727,7 @@
       "manager_email": "Matthew.McNeill@tierp.se",
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761397",
@@ -1223,7 +1745,7 @@
       "manager_email": "anna.aronsson@krokom.se",
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761973",
@@ -1241,7 +1763,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761975",
@@ -1259,7 +1781,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761977",
@@ -1277,7 +1799,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761981",
@@ -1295,7 +1817,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761983",
@@ -1313,7 +1835,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761985",
@@ -1331,7 +1853,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761987",
@@ -1349,7 +1871,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761989",
@@ -1367,7 +1889,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761991",
@@ -1385,7 +1907,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761993",
@@ -1403,7 +1925,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761995",
@@ -1421,7 +1943,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761997",
@@ -1439,7 +1961,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31761999",
@@ -1457,7 +1979,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31762001",
@@ -1475,7 +1997,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31762003",
@@ -1493,7 +2015,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31762005",
@@ -1511,7 +2033,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31762025",
@@ -1529,7 +2051,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31762027",
@@ -1547,7 +2069,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31762029",
@@ -1565,7 +2087,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31762031",
@@ -1583,7 +2105,7 @@
       "manager_email": null,
       "first_seen": "2026-11-21T13:13:34.115Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31764343",
@@ -1601,7 +2123,7 @@
       "manager_email": null,
       "first_seen": "2026-11-23T15:39:48.647Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31770765",
@@ -1619,7 +2141,7 @@
       "manager_email": null,
       "first_seen": "2026-11-24T15:29:55.087Z",
       "last_seen": "2026-12-14T21:57:28.996Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31773378",
@@ -1637,7 +2159,7 @@
       "manager_email": "sarah.teodorsson@jarfalla.se",
       "first_seen": "2026-11-24T15:29:55.087Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31773968",
@@ -1655,7 +2177,7 @@
       "manager_email": null,
       "first_seen": "2026-11-24T15:29:55.087Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31775015",
@@ -1673,7 +2195,7 @@
       "manager_email": null,
       "first_seen": "2026-11-25T15:16:47.129Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31776292",
@@ -1691,7 +2213,7 @@
       "manager_email": "ingrid@optimalomsorg.se",
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31778322",
@@ -1709,7 +2231,7 @@
       "manager_email": null,
       "first_seen": "2026-11-25T15:16:47.129Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31778396",
@@ -1727,7 +2249,7 @@
       "manager_email": "lotta.johansson@hoganas.se",
       "first_seen": "2026-11-25T15:16:47.129Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31780090",
@@ -1745,7 +2267,7 @@
       "manager_email": "lina.mbairi@boden.se",
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31780331",
@@ -1763,7 +2285,7 @@
       "manager_email": "eva-lisa.nordfamne@regionorebrolan.se",
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31782929",
@@ -1781,7 +2303,7 @@
       "manager_email": null,
       "first_seen": "2026-11-26T14:42:31.068Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31787609",
@@ -1799,7 +2321,7 @@
       "manager_email": null,
       "first_seen": "2026-11-27T14:40:37.357Z",
       "last_seen": "2026-12-14T21:57:28.996Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31788642",
@@ -1817,7 +2339,7 @@
       "manager_email": null,
       "first_seen": "2026-11-28T13:51:55.578Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31789026",
@@ -1835,7 +2357,7 @@
       "manager_email": "annica.sommar@gryning.se",
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31789053",
@@ -1853,7 +2375,7 @@
       "manager_email": "annica.sommar@gryning.se",
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31790994",
@@ -1871,7 +2393,7 @@
       "manager_email": "lena.maria.lindahl@vgregion.se",
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31791200",
@@ -1889,7 +2411,7 @@
       "manager_email": "camilla.persson@lycksele.se",
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31791633",
@@ -1907,7 +2429,7 @@
       "manager_email": null,
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31792084",
@@ -1925,7 +2447,7 @@
       "manager_email": "maria.akerlind@hallstahammar.se",
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31792091",
@@ -1943,7 +2465,7 @@
       "manager_email": "Amanda.krassman@helsingborg.se",
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31792173",
@@ -1961,7 +2483,7 @@
       "manager_email": "Jenny.Pantzar@nybro.se",
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31792651",
@@ -1979,7 +2501,7 @@
       "manager_email": null,
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31796226",
@@ -1997,7 +2519,7 @@
       "manager_email": null,
       "first_seen": "2026-11-30T16:33:24.117Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31797066",
@@ -2015,7 +2537,7 @@
       "manager_email": null,
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31798809",
@@ -2033,7 +2555,7 @@
       "manager_email": null,
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31798837",
@@ -2051,7 +2573,7 @@
       "manager_email": "Catharina.frestro@jarfalla.se",
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31801719",
@@ -2069,7 +2591,7 @@
       "manager_email": "marielouise.englund@regiondalarna.se",
       "first_seen": "2026-12-01T23:26:31.976Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31803780",
@@ -2087,7 +2609,7 @@
       "manager_email": null,
       "first_seen": "2026-12-03T04:34:44.348Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31806961",
@@ -2105,7 +2627,7 @@
       "manager_email": null,
       "first_seen": "2026-12-03T04:34:44.348Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31807208",
@@ -2123,7 +2645,7 @@
       "manager_email": "Charlotta.OstermanMenander@danderyd.se",
       "first_seen": "2026-12-03T04:34:44.348Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31807230",
@@ -2141,7 +2663,7 @@
       "manager_email": "Charlotta.OstermanMenander@danderyd.se",
       "first_seen": "2026-12-03T04:34:44.348Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31807262",
@@ -2159,7 +2681,7 @@
       "manager_email": "carina.eriksson@kramfors.se",
       "first_seen": "2026-12-03T04:34:44.348Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31811312",
@@ -2177,7 +2699,7 @@
       "manager_email": "carina.petersson@uppvidinge.se",
       "first_seen": "2026-12-04T05:42:45.080Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31811822",
@@ -2195,7 +2717,7 @@
       "manager_email": "anna-karin.raden@dalsed.se",
       "first_seen": "2026-12-04T05:42:45.080Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31812985",
@@ -2213,7 +2735,7 @@
       "manager_email": null,
       "first_seen": "2026-12-04T05:42:45.080Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31814195",
@@ -2231,7 +2753,7 @@
       "manager_email": "ulrika.reje@morbylanga.se",
       "first_seen": "2026-12-05T13:59:20.452Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31815163",
@@ -2249,7 +2771,7 @@
       "manager_email": null,
       "first_seen": "2026-12-05T13:59:20.452Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31817961",
@@ -2267,7 +2789,7 @@
       "manager_email": "olof.martinsson@socialnordost.goteborg.se",
       "first_seen": "2026-12-05T13:59:20.452Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31819567",
@@ -2285,7 +2807,7 @@
       "manager_email": "jenny.knutsson@varberg.se",
       "first_seen": "2026-12-07T16:38:56.844Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31828886",
@@ -2303,7 +2825,7 @@
       "manager_email": null,
       "first_seen": "2026-12-08T16:12:03.727Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31830763",
@@ -2321,7 +2843,7 @@
       "manager_email": null,
       "first_seen": "2026-12-09T18:40:58.752Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31837024",
@@ -2339,7 +2861,7 @@
       "manager_email": "rekrytering@almia.se",
       "first_seen": "2026-12-10T20:33:40.885Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31850428",
@@ -2357,7 +2879,7 @@
       "manager_email": "henrik.thorstensson@mariestad.se",
       "first_seen": "2026-12-14T21:57:28.996Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
+      "days_since_expiry": 10
     },
     {
       "id": "31859809",
@@ -2375,60 +2897,6 @@
       "manager_email": "jonas.mellberg@kriminalvarden.se",
       "first_seen": "2026-12-16T15:47:11.902Z",
       "last_seen": "2026-12-20T10:34:35.785Z",
-      "days_since_expiry": 9
-    },
-    {
-      "id": "31613267",
-      "headline": "Student Care Coordinator",
-      "employer": "Internationella Engelska Skolan i Sverige AB",
-      "municipality": "Österåker",
-      "region": "Stockholms län",
-      "category": "Kurator",
-      "publication_date": "2026-10-19T11:34:38",
-      "application_deadline": "2026-12-19T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31613267",
-      "manager_name": "Christina Aspgren",
-      "manager_role": null,
-      "manager_phone": "0707756796",
-      "manager_email": "christina.aspgren.osteraker@engelska.se",
-      "first_seen": "2026-10-19T10:29:38.244Z",
-      "last_seen": "2026-12-19T10:27:11.863Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31755045",
-      "headline": "Senior Embedded Software Integration Engineer  Software Platforms & CI/CD",
-      "employer": "Hykmann Global Business Solutions AB",
-      "municipality": "Göteborg",
-      "region": "Västra Götalands län",
-      "category": "Övrigt socialt arbete",
-      "publication_date": "2026-11-19T22:06:40",
-      "application_deadline": "2026-12-19T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31755045",
-      "manager_name": null,
-      "manager_role": null,
-      "manager_phone": null,
-      "manager_email": null,
-      "first_seen": "2026-11-20T13:48:44.144Z",
-      "last_seen": "2026-12-19T10:27:11.863Z",
-      "days_since_expiry": 10
-    },
-    {
-      "id": "31818168",
-      "headline": "Socialsekreterare, BoF, sökes för konsultuppdrag i Västernorrlands län",
-      "employer": "Socionomera Bemanning AB",
-      "municipality": "Sollefteå",
-      "region": "Västernorrlands län",
-      "category": "Socialsekreterare",
-      "publication_date": "2026-12-05T01:02:25",
-      "application_deadline": "2026-12-19T23:59:59",
-      "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31818168",
-      "manager_name": "Damir Sabani",
-      "manager_role": "Konsultchef",
-      "manager_phone": "040-300 352",
-      "manager_email": "damir.sabani@socionomera.se",
-      "first_seen": "2026-12-05T13:59:20.452Z",
-      "last_seen": "2026-12-19T10:27:11.863Z",
       "days_since_expiry": 10
     }
   ]
